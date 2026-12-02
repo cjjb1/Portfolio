@@ -1443,6 +1443,18 @@ code {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
+.project-card-tags .tech-badge img.render-wordmark {
+  width: auto;
+}
+
+img.render-wordmark {
+  filter: invert(1);
+}
+
+[data-theme="light"] img.render-wordmark {
+  filter: none;
+}
+
 .project-card-tags .tech-badge img {
   width: 18px;
   height: 18px;
@@ -2155,6 +2167,10 @@ code {
   display: inline-block !important;
   flex-shrink: 0 !important;
   vertical-align: middle !important;
+}
+
+.tech-tags .tech-badge img.render-wordmark {
+  width: auto !important;
 }
 
 .tech-tags .tech-badge span {
@@ -3703,6 +3719,10 @@ code {
   transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
+.carousel-logo.render-wordmark {
+  width: 96px;
+}
+
 .carousel-logo[src$="zapier-wordmark.png"] {
   width: 96px;
   object-fit: cover;
@@ -3751,6 +3771,9 @@ code {
   }
   .carousel-name {
     font-size: 0.78rem;
+  }
+  .carousel-logo.render-wordmark {
+    width: 76px;
   }
   .carousel-logo[src$="zapier-wordmark.png"] {
     width: 76px;
