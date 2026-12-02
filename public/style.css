@@ -1443,15 +1443,13 @@ code {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
 }
 
-.project-card-tags .tech-badge img.render-wordmark {
-  width: auto;
-}
-
-img.render-wordmark {
+img.render-wordmark,
+img.render-symbol {
   filter: invert(1);
 }
 
-[data-theme="light"] img.render-wordmark {
+[data-theme="light"] img.render-wordmark,
+[data-theme="light"] img.render-symbol {
   filter: none;
 }
 
