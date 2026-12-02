@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="632" viewBox="0 0 1280 632" role="img" lang="es" aria-labelledby="title description">
+  <title id="title">Diagrama general de flujo</title>
+  <desc id="description">La compilación y publicación sirven la PWA. Los datos, la práctica, el audio, las preferencias y el acceso sin conexión se gestionan en el navegador.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 10" refX="7" refY="5" markerWidth="5" markerHeight="6" orient="auto"><path d="M0 0 8 5 0 10z" fill="#68b9ff"/></marker></defs>
+  <rect width="1280" height="632" rx="14" fill="#1e222b"/>
+  <g fill="#f3f5fa" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <rect x="456" y="28" width="368" height="48" rx="24" fill="#242a35" stroke="#7b869a"/><text x="640" y="58" text-anchor="middle" font-size="17">GitHub · Compilación Node.js</text>
+    <path d="M640 77v38" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="456" y="117" width="368" height="52" rx="6" fill="#242a35" stroke="#7b869a"/><text x="640" y="149" text-anchor="middle" font-size="17">Sitio estático en Render</text>
+    <path d="M640 170v39" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="456" y="211" width="368" height="58" rx="6" fill="#242a35" stroke="#7b869a"/><text x="640" y="246" text-anchor="middle" font-size="17">Aplicación web instalable</text>
+    <path d="M640 270v63H152v52" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="34" y="387" width="236" height="64" rx="6" fill="#242a35" stroke="#7b869a"/><text x="152" y="414" text-anchor="middle" font-size="17">Aplicación web</text><text x="152" y="436" text-anchor="middle" font-size="17">instalable</text>
+    <path d="M152 452v54" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="34" y="508" width="236" height="68" rx="6" fill="#242a35" stroke="#7b869a"/><text x="152" y="548" text-anchor="middle" font-size="16">Acceso sin conexión</text>
+    <path d="M640 270v63H396v52" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="278" y="387" width="236" height="64" rx="6" fill="#242a35" stroke="#7b869a"/><text x="396" y="425" text-anchor="middle" font-size="17">Datos de estudio</text>
+    <path d="M396 452v54" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="278" y="508" width="236" height="68" rx="6" fill="#242a35" stroke="#7b869a"/><text x="396" y="548" text-anchor="middle" font-size="16">data.js y manual-data.js</text>
+    <path d="M640 270v63H640v52" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="522" y="387" width="236" height="64" rx="6" fill="#242a35" stroke="#7b869a"/><text x="640" y="425" text-anchor="middle" font-size="17">Práctica con fichas</text>
+    <path d="M640 452v54" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="522" y="508" width="236" height="68" rx="6" fill="#242a35" stroke="#7b869a"/><text x="640" y="548" text-anchor="middle" font-size="16">Filtros, tarjetas y repaso</text>
+    <path d="M640 270v63H884v52" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="766" y="387" width="236" height="64" rx="6" fill="#242a35" stroke="#7b869a"/><text x="884" y="425" text-anchor="middle" font-size="17">Voces del navegador</text>
+    <path d="M884 452v54" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="766" y="508" width="236" height="68" rx="6" fill="#242a35" stroke="#7b869a"/><text x="884" y="548" text-anchor="middle" font-size="16">Web Speech API</text>
+    <path d="M640 270v63H1128v52" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="1010" y="387" width="236" height="64" rx="6" fill="#242a35" stroke="#7b869a"/><text x="1128" y="425" text-anchor="middle" font-size="17">Avance y favoritos</text>
+    <path d="M1128 452v54" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="1010" y="508" width="236" height="68" rx="6" fill="#242a35" stroke="#7b869a"/><text x="1128" y="548" text-anchor="middle" font-size="16">localStorage e IndexedDB</text>
+  </g>
+</svg>

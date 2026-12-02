@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" lang="es" aria-labelledby="title description">
+  <title id="title">Progreso y tiempo de uso</title>
+  <desc id="description">La app guarda la posición por sección y los favoritos en localStorage. El tiempo acumulado se mantiene en IndexedDB.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 10" refX="7" refY="5" markerWidth="5" markerHeight="6" orient="auto"><path d="M0 0 8 5 0 10z" fill="#68b9ff"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#1e222b"/>
+  <g fill="#f3f5fa" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="480" y="47" text-anchor="middle" font-size="24">Progreso y tiempo de uso</text>
+    <rect x="125" y="94" width="283" height="66" rx="6" fill="#242a35" stroke="#7b869a"/><text x="266.5" y="133" text-anchor="middle" font-size="17">Avance y favoritos</text><path d="M409 127H547" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="549" y="94" width="286" height="66" rx="6" fill="#242a35" stroke="#7b869a"/><text x="692" y="133" text-anchor="middle" font-size="17">localStorage</text>
+    <rect x="125" y="190" width="283" height="66" rx="6" fill="#242a35" stroke="#7b869a"/><text x="266.5" y="229" text-anchor="middle" font-size="17">Medir tiempo de uso</text><path d="M409 223H547" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/><rect x="549" y="190" width="286" height="66" rx="6" fill="#242a35" stroke="#7b869a"/><text x="692" y="229" text-anchor="middle" font-size="17">IndexedDB</text>
+  </g>
+</svg>

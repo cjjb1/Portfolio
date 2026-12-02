@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" lang="en" aria-labelledby="title description">
+  <title id="title">PWA architecture</title>
+  <desc id="description">The mobile interface and study data are served as static files. The browser manages voices, caching and progress.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 10" refX="7" refY="5" markerWidth="5" markerHeight="6" orient="auto"><path d="M0 0 8 5 0 10z" fill="#68b9ff"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#1e222b"/>
+  <g fill="#f3f5fa" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="480" y="60" text-anchor="middle" font-size="24">PWA architecture</text>
+    <rect x="325" y="76" width="310" height="49" rx="6" fill="#242a35" stroke="#7b869a"/><text x="480" y="107" text-anchor="middle" font-size="17">Static site on Render</text>
+    <path d="M480 126v31" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="325" y="159" width="310" height="49" rx="6" fill="#242a35" stroke="#7b869a"/><text x="480" y="190" text-anchor="middle" font-size="17">JavaScript interface</text>
+    <path d="M480 209v19H247v25" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <path d="M480 228h233v25" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="92" y="255" width="310" height="49" rx="6" fill="#242a35" stroke="#7b869a"/><text x="247" y="286" text-anchor="middle" font-size="17">Study cards</text>
+    <rect x="558" y="255" width="310" height="49" rx="6" fill="#242a35" stroke="#7b869a"/><text x="713" y="286" text-anchor="middle" font-size="17">Voices and local storage</text>
+  </g>
+</svg>

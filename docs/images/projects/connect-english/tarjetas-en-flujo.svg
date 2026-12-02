@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" lang="en" aria-labelledby="title description">
+  <title id="title">Flashcards and review</title>
+  <desc id="description">Search, filters and favorites help choose what to study. After reading in English, the learner can choose when to reveal the translation.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 10" refX="7" refY="5" markerWidth="5" markerHeight="6" orient="auto"><path d="M0 0 8 5 0 10z" fill="#68b9ff"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#1e222b"/>
+  <g fill="#f3f5fa" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="480" y="60" text-anchor="middle" font-size="24">Flashcards and review</text>
+    <rect x="28" y="133" width="202" height="76" rx="6" fill="#242a35" stroke="#7b869a"/><text x="129" y="177" text-anchor="middle" font-size="16">Choose a section</text><path d="M231 171H260" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="262" y="133" width="202" height="76" rx="6" fill="#242a35" stroke="#7b869a"/><text x="363" y="177" text-anchor="middle" font-size="16">Search or filter</text><path d="M465 171H494" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="496" y="133" width="202" height="76" rx="6" fill="#242a35" stroke="#7b869a"/><text x="597" y="177" text-anchor="middle" font-size="16">Read in English</text><path d="M699 171H728" fill="none" stroke="#a2aab9" stroke-width="1.7" marker-end="url(#arrow)"/>
+    <rect x="730" y="133" width="202" height="76" rx="6" fill="#242a35" stroke="#7b869a"/><text x="831" y="177" text-anchor="middle" font-size="16">Reveal translation</text>
+  </g>
+</svg>

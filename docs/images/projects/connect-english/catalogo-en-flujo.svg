@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" lang="en" aria-labelledby="title description">
+  <title id="title">Five study sections</title>
+  <desc id="description">2,010 phrases, 300 sentence-building cards, 600 verb-tense cards, 2,000 vocabulary cards and 1,100 question-and-answer cards.</desc>
+  <defs><marker id="arrow" viewBox="0 0 8 10" refX="7" refY="5" markerWidth="5" markerHeight="6" orient="auto"><path d="M0 0 8 5 0 10z" fill="#68b9ff"/></marker></defs>
+  <rect width="960" height="320" rx="14" fill="#1e222b"/>
+  <g fill="#f3f5fa" font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="480" y="34" text-anchor="middle" font-size="23">Five study sections</text>
+    <text x="25" y="76" font-size="17">Phrases</text><rect x="260" y="55" width="490.0" height="27" rx="4" fill="#9ba6ff"/><text x="764" y="75" font-size="17">2,010</text>
+    <text x="25" y="121" font-size="17">Sentence building</text><rect x="260" y="100" width="73.1" height="27" rx="4" fill="#8bcefb"/><text x="347.13432835820896" y="120" font-size="17">300</text>
+    <text x="25" y="166" font-size="17">Verb tenses</text><rect x="260" y="145" width="146.3" height="27" rx="4" fill="#86d7c2"/><text x="420.2686567164179" y="165" font-size="17">600</text>
+    <text x="25" y="211" font-size="17">Vocabulary</text><rect x="260" y="190" width="487.6" height="27" rx="4" fill="#e9bf88"/><text x="761.5621890547263" y="210" font-size="17">2,000</text>
+    <text x="25" y="256" font-size="17">Questions and answers</text><rect x="260" y="235" width="268.2" height="27" rx="4" fill="#e6a8bb"/><text x="542.1592039800995" y="255" font-size="17">1,100</text>
+  </g>
+</svg>

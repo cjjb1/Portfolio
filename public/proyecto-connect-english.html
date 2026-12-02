@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Connect English | Carlos Juárez</title>
+  <meta name="description" content="Connect English, aplicación móvil instalable para aprender inglés con tarjetas, audio y estudio sin conexión.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="reclamaciones.css?v=1">
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('portfolio-theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+</head>
+<body class="project-page-body" data-page="connect">
+
+  <!-- Header / Barra de Navegación -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo" data-i18n-title="connect.home" title="Inicio">
+        <span class="logo-mark">&lt;Carlos Juárez/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="proyectos.html" class="btn-nav" style="background: rgba(24, 139, 246, 0.2); font-weight: 600;"><span data-i18n="connect.back">Volver al catálogo</span></a></li>
+        <li><a href="index.html#about" data-i18n="nav.about">Perfil</a></li>
+        <li><a href="credentials.html" data-i18n="nav.credentials">CV - Master IA</a></li>
+        <li><a href="index.html#metrics" data-i18n="nav.metrics">Impacto</a></li>
+        <li><a href="index.html#skills" data-i18n="nav.stack">Stack</a></li>
+        <li><a href="contactos.html" data-i18n="nav.contact">Contactos</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="lang-toggle-btn" aria-label="Cambiar idioma a Inglés / Switch to English" title="Alternar idioma (ES / EN)">
+          <span class="lang-code es active" data-lang="es">ES</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-code en" data-lang="en">EN</span>
+        </button>
+        <a href="https://www.linkedin.com/in/carlosj-juarez/" target="_blank" rel="noopener noreferrer" class="theme-toggle-btn" aria-label="Perfil de LinkedIn" title="Ver perfil en LinkedIn">
+          <img src="images/logos/linkedin.svg" alt="LinkedIn" style="width: 18px; height: 18px; display: block;" />
+        </a>
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Cambiar a modo diurno o nocturno" title="Alternar modo diurno / nocturno">
+          <svg class="theme-icon theme-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon theme-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú de navegación">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="project-page-hero">
+    <div class="container">
+      <nav class="project-breadcrumb" aria-label="Ruta de navegación">
+        <a href="index.html" data-i18n="connect.home">Inicio</a>
+        <span aria-hidden="true">&rsaquo;</span>
+        <a href="proyectos.html" data-i18n="nav.projects">Proyectos</a>
+        <span aria-hidden="true">&rsaquo;</span>
+        <span aria-current="page">Connect English</span>
+      </nav>
+      <a href="proyectos.html" class="btn btn-secondary btn-sm" data-i18n="connect.back">Volver al catálogo</a>
+    </div>
+  </section>
+
+  <main class="project-page-main">
+    <div class="container">
+      <article class="project-item" id="project-connect-english">
+        <div class="project-info">
+          <div class="project-top">
+            <span class="badge-cat" data-i18n="connect.cat">Educación · Aplicaciones móviles</span>
+            <span class="status-indicator" data-i18n="projects.statusProd">● En Producción</span>
+            <span class="project-participation" data-i18n="projects.participationEndToEnd">end-to-end</span>
+          </div>
+          <h1 class="project-name">Connect English</h1>
+          <p class="project-pitch" data-i18n-html="connect.pitch">Aplicación web móvil e instalable para <strong>aprender inglés</strong>. Reúne <strong>6.010 fichas en cinco secciones</strong>, con búsqueda, ejercicios de memoria, pronunciación bilingüe, modo manos libres y guardado del avance en el dispositivo.</p>
+          <div class="project-drawer-action"><a href="https://englishapp-i6jf.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="connect.tryApp">Abrir aplicación</a></div>
+
+          <div class="project-previews-grid">
+            <a class="project-preview-card" href="images/projects/connect-english/interfaz-movil.png" data-connect-lightbox="connect.preview">
+              <div class="preview-thumb-wrap is-portrait"><img src="images/projects/connect-english/interfaz-movil.png" alt="" width="500" height="1440"></div>
+              <div class="preview-card-info">
+                <h3 class="preview-card-title" data-i18n="connect.preview">Interfaz móvil</h3>
+                <p class="preview-card-desc" data-i18n="connect.previewDesc">Captura de la compilación local con una ficha de estudio y los controles de práctica.</p>
+                <span class="preview-card-link"><span data-i18n="projects.uiExpand">Ampliar interfaz</span></span>
+              </div>
+            </a>
+            <a class="project-preview-card" href="images/projects/connect-english/arquitectura-es-sketchnote.webp" data-connect-lightbox="connect.arch" data-connect-asset="arquitectura|-sketchnote|webp">
+              <div class="preview-thumb-wrap"><img src="images/projects/connect-english/arquitectura-es-sketchnote.webp" alt="" width="1672" height="941" data-connect-asset="arquitectura|-sketchnote|webp"></div>
+              <div class="preview-card-info">
+                <h3 class="preview-card-title" data-i18n="connect.arch">Arquitectura técnica</h3>
+                <p class="preview-card-desc" data-i18n="connect.archDesc">PWA, fichas locales, pronunciación y almacenamiento en el navegador.</p>
+                <span class="preview-card-link"><span data-i18n="connect.expand">Ampliar lámina</span></span>
+              </div>
+            </a>
+            <a class="project-preview-card" href="images/projects/connect-english/flujo-general-es.svg" data-connect-lightbox="connect.flowTitle" data-connect-asset="flujo-general||svg">
+              <div class="preview-thumb-wrap"><img src="images/projects/connect-english/flujo-general-es.svg" alt="" width="1280" height="632" data-connect-asset="flujo-general||svg"></div>
+              <div class="preview-card-info">
+                <h3 class="preview-card-title" data-i18n="connect.flowTitle">Diagrama general de flujo</h3>
+                <p class="preview-card-desc" data-i18n="connect.flowDesc">Del catálogo de ejercicios al repaso, la pronunciación, la persistencia local y la caché sin conexión.</p>
+                <span class="preview-card-link"><span data-i18n="connect.flow">Ver diagrama de flujo</span></span>
+              </div>
+            </a>
+          </div>
+
+          <section class="rec-gallery" aria-labelledby="connect-gallery-title">
+            <div class="rec-intro">
+              <h2 id="connect-gallery-title" data-i18n="connect.gallery">Colección visual</h2>
+              <p data-i18n="connect.galleryIntro">Ocho láminas sobre la experiencia de estudio, los datos, el trabajo sin conexión y el despliegue. Cada una incluye un diagrama editable.</p>
+            </div>
+            <nav class="rec-index" data-i18n-aria="connect.sheetsIndex" aria-label="Índice de láminas">
+              <a href="#lamina-arquitectura" data-i18n="connect.title-arquitectura">Arquitectura de la PWA</a>
+              <a href="#lamina-catalogo" data-i18n="connect.title-catalogo">Cinco secciones de estudio</a>
+              <a href="#lamina-tarjetas" data-i18n="connect.title-tarjetas">Tarjetas y repaso</a>
+              <a href="#lamina-pronunciacion" data-i18n="connect.title-pronunciacion">Pronunciación y manos libres</a>
+              <a href="#lamina-progreso" data-i18n="connect.title-progreso">Progreso y tiempo de uso</a>
+              <a href="#lamina-offline" data-i18n="connect.title-offline">Instalación y estudio sin conexión</a>
+              <a href="#lamina-contenido" data-i18n="connect.title-contenido">Del manual a las fichas</a>
+              <a href="#lamina-despliegue" data-i18n="connect.title-despliegue">Publicación y actualizaciones</a>
+            </nav>
+            <div class="rec-grid">
+              <article class="rec-card" id="lamina-arquitectura">
+                <div class="rec-card-heading"><h3 id="title-arquitectura" data-i18n="connect.title-arquitectura">Arquitectura de la PWA</h3></div>
+                <a class="rec-image" href="images/projects/connect-english/arquitectura-es-sketchnote.webp" data-connect-lightbox="connect.title-arquitectura" data-connect-asset="arquitectura|-sketchnote|webp" aria-labelledby="expand-arquitectura title-arquitectura">
+                  <img src="images/projects/connect-english/arquitectura-es-sketchnote.webp" alt="" width="1672" height="941" data-connect-asset="arquitectura|-sketchnote|webp" loading="lazy" decoding="async">
+                  <span id="expand-arquitectura" data-i18n="connect.expand">Ampliar lámina</span>
+                </a>
+                <p id="label-arquitectura" data-i18n="connect.desc-arquitectura">La interfaz móvil y los datos de estudio se sirven como archivos estáticos. El navegador gestiona las voces, la caché y el progreso.</p>
+                <details>
+                  <summary data-i18n="connect.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/connect-english/arquitectura-es-flujo.svg" target="_blank" rel="noopener" data-connect-asset="arquitectura|-flujo|svg" aria-labelledby="label-arquitectura">
+                    <img src="images/projects/connect-english/arquitectura-es-flujo.svg" alt="" width="960" height="320" data-connect-asset="arquitectura|-flujo|svg" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/connect-english/arquitectura-es.mmd" data-connect-asset="arquitectura||mmd" download data-i18n="connect.editable">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-catalogo">
+                <div class="rec-card-heading"><h3 id="title-catalogo" data-i18n="connect.title-catalogo">Cinco secciones de estudio</h3></div>
+                <a class="rec-image" href="images/projects/connect-english/catalogo-es-sketchnote.webp" data-connect-lightbox="connect.title-catalogo" data-connect-asset="catalogo|-sketchnote|webp" aria-labelledby="expand-catalogo title-catalogo">
+                  <img src="images/projects/connect-english/catalogo-es-sketchnote.webp" alt="" width="1672" height="941" data-connect-asset="catalogo|-sketchnote|webp" loading="lazy" decoding="async">
+                  <span id="expand-catalogo" data-i18n="connect.expand">Ampliar lámina</span>
+                </a>
+                <p id="label-catalogo" data-i18n="connect.desc-catalogo">2.010 frases, 300 fichas de construcción, 600 de tiempos verbales, 2.000 de vocabulario y 1.100 de preguntas y respuestas.</p>
+                <details>
+                  <summary data-i18n="connect.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/connect-english/catalogo-es-flujo.svg" target="_blank" rel="noopener" data-connect-asset="catalogo|-flujo|svg" aria-labelledby="label-catalogo">
+                    <img src="images/projects/connect-english/catalogo-es-flujo.svg" alt="" width="960" height="320" data-connect-asset="catalogo|-flujo|svg" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/connect-english/catalogo-es.mmd" data-connect-asset="catalogo||mmd" download data-i18n="connect.editable">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-tarjetas">
+                <div class="rec-card-heading"><h3 id="title-tarjetas" data-i18n="connect.title-tarjetas">Tarjetas y repaso</h3></div>
+                <a class="rec-image" href="images/projects/connect-english/tarjetas-es-sketchnote.webp" data-connect-lightbox="connect.title-tarjetas" data-connect-asset="tarjetas|-sketchnote|webp" aria-labelledby="expand-tarjetas title-tarjetas">
+                  <img src="images/projects/connect-english/tarjetas-es-sketchnote.webp" alt="" width="1672" height="941" data-connect-asset="tarjetas|-sketchnote|webp" loading="lazy" decoding="async">
+                  <span id="expand-tarjetas" data-i18n="connect.expand">Ampliar lámina</span>
+                </a>
+                <p id="label-tarjetas" data-i18n="connect.desc-tarjetas">La búsqueda, los filtros y los favoritos permiten elegir qué estudiar. Tras leer en inglés, el estudiante decide cuándo revelar la traducción.</p>
+                <details>
+                  <summary data-i18n="connect.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/connect-english/tarjetas-es-flujo.svg" target="_blank" rel="noopener" data-connect-asset="tarjetas|-flujo|svg" aria-labelledby="label-tarjetas">
+                    <img src="images/projects/connect-english/tarjetas-es-flujo.svg" alt="" width="960" height="320" data-connect-asset="tarjetas|-flujo|svg" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/connect-english/tarjetas-es.mmd" data-connect-asset="tarjetas||mmd" download data-i18n="connect.editable">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-pronunciacion">
+                <div class="rec-card-heading"><h3 id="title-pronunciacion" data-i18n="connect.title-pronunciacion">Pronunciación y manos libres</h3></div>
+                <a class="rec-image" href="images/projects/connect-english/pronunciacion-es-sketchnote.webp" data-connect-lightbox="connect.title-pronunciacion" data-connect-asset="pronunciacion|-sketchnote|webp" aria-labelledby="expand-pronunciacion title-pronunciacion">
+                  <img src="images/projects/connect-english/pronunciacion-es-sketchnote.webp" alt="" width="1672" height="941" data-connect-asset="pronunciacion|-sketchnote|webp" loading="lazy" decoding="async">
+                  <span id="expand-pronunciacion" data-i18n="connect.expand">Ampliar lámina</span>
+                </a>
+                <p id="label-pronunciacion" data-i18n="connect.desc-pronunciacion">La Web Speech API usa las voces del dispositivo. El modo manos libres alterna inglés y español con pausas configurables.</p>
+                <details>
+                  <summary data-i18n="connect.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/connect-english/pronunciacion-es-flujo.svg" target="_blank" rel="noopener" data-connect-asset="pronunciacion|-flujo|svg" aria-labelledby="label-pronunciacion">
+                    <img src="images/projects/connect-english/pronunciacion-es-flujo.svg" alt="" width="960" height="320" data-connect-asset="pronunciacion|-flujo|svg" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/connect-english/pronunciacion-es.mmd" data-connect-asset="pronunciacion||mmd" download data-i18n="connect.editable">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-progreso">
+                <div class="rec-card-heading"><h3 id="title-progreso" data-i18n="connect.title-progreso">Progreso y tiempo de uso</h3></div>
+                <a class="rec-image" href="images/projects/connect-english/progreso-es-sketchnote.webp" data-connect-lightbox="connect.title-progreso" data-connect-asset="progreso|-sketchnote|webp" aria-labelledby="expand-progreso title-progreso">
+                  <img src="images/projects/connect-english/progreso-es-sketchnote.webp" alt="" width="1672" height="941" data-connect-asset="progreso|-sketchnote|webp" loading="lazy" decoding="async">
+                  <span id="expand-progreso" data-i18n="connect.expand">Ampliar lámina</span>
+                </a>
+                <p id="label-progreso" data-i18n="connect.desc-progreso">La app guarda la posición por sección y los favoritos en localStorage. El tiempo acumulado se mantiene en IndexedDB.</p>
+                <details>
+                  <summary data-i18n="connect.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/connect-english/progreso-es-flujo.svg" target="_blank" rel="noopener" data-connect-asset="progreso|-flujo|svg" aria-labelledby="label-progreso">
+                    <img src="images/projects/connect-english/progreso-es-flujo.svg" alt="" width="960" height="320" data-connect-asset="progreso|-flujo|svg" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/connect-english/progreso-es.mmd" data-connect-asset="progreso||mmd" download data-i18n="connect.editable">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-offline">
+                <div class="rec-card-heading"><h3 id="title-offline" data-i18n="connect.title-offline">Instalación y estudio sin conexión</h3></div>
+                <a class="rec-image" href="images/projects/connect-english/offline-es-sketchnote.webp" data-connect-lightbox="connect.title-offline" data-connect-asset="offline|-sketchnote|webp" aria-labelledby="expand-offline title-offline">
+                  <img src="images/projects/connect-english/offline-es-sketchnote.webp" alt="" width="1672" height="941" data-connect-asset="offline|-sketchnote|webp" loading="lazy" decoding="async">
+                  <span id="expand-offline" data-i18n="connect.expand">Ampliar lámina</span>
+                </a>
+                <p id="label-offline" data-i18n="connect.desc-offline">Tras preparar la caché, la interfaz y las fichas quedan disponibles sin conexión. El audio depende de las voces disponibles en el dispositivo.</p>
+                <details>
+                  <summary data-i18n="connect.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/connect-english/offline-es-flujo.svg" target="_blank" rel="noopener" data-connect-asset="offline|-flujo|svg" aria-labelledby="label-offline">
+                    <img src="images/projects/connect-english/offline-es-flujo.svg" alt="" width="960" height="320" data-connect-asset="offline|-flujo|svg" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/connect-english/offline-es.mmd" data-connect-asset="offline||mmd" download data-i18n="connect.editable">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-contenido">
+                <div class="rec-card-heading"><h3 id="title-contenido" data-i18n="connect.title-contenido">Del manual a las fichas</h3></div>
+                <a class="rec-image" href="images/projects/connect-english/contenido-es-sketchnote.webp" data-connect-lightbox="connect.title-contenido" data-connect-asset="contenido|-sketchnote|webp" aria-labelledby="expand-contenido title-contenido">
+                  <img src="images/projects/connect-english/contenido-es-sketchnote.webp" alt="" width="1672" height="941" data-connect-asset="contenido|-sketchnote|webp" loading="lazy" decoding="async">
+                  <span id="expand-contenido" data-i18n="connect.expand">Ampliar lámina</span>
+                </a>
+                <p id="label-contenido" data-i18n="connect.desc-contenido">El importador transforma el manual A2–B1 en datos JavaScript. El navegador combina las 4.000 fichas importadas con 2.010 frases originales.</p>
+                <details>
+                  <summary data-i18n="connect.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/connect-english/contenido-es-flujo.svg" target="_blank" rel="noopener" data-connect-asset="contenido|-flujo|svg" aria-labelledby="label-contenido">
+                    <img src="images/projects/connect-english/contenido-es-flujo.svg" alt="" width="960" height="320" data-connect-asset="contenido|-flujo|svg" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/connect-english/contenido-es.mmd" data-connect-asset="contenido||mmd" download data-i18n="connect.editable">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-despliegue">
+                <div class="rec-card-heading"><h3 id="title-despliegue" data-i18n="connect.title-despliegue">Publicación y actualizaciones</h3></div>
+                <a class="rec-image" href="images/projects/connect-english/despliegue-es-sketchnote.webp" data-connect-lightbox="connect.title-despliegue" data-connect-asset="despliegue|-sketchnote|webp" aria-labelledby="expand-despliegue title-despliegue">
+                  <img src="images/projects/connect-english/despliegue-es-sketchnote.webp" alt="" width="1672" height="941" data-connect-asset="despliegue|-sketchnote|webp" loading="lazy" decoding="async">
+                  <span id="expand-despliegue" data-i18n="connect.expand">Ampliar lámina</span>
+                </a>
+                <p id="label-despliegue" data-i18n="connect.desc-despliegue">El proceso de compilación prepara dist y una clave de caché por versión y contenido. La app ofrece aplicar la actualización al usuario.</p>
+                <details>
+                  <summary data-i18n="connect.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/connect-english/despliegue-es-flujo.svg" target="_blank" rel="noopener" data-connect-asset="despliegue|-flujo|svg" aria-labelledby="label-despliegue">
+                    <img src="images/projects/connect-english/despliegue-es-flujo.svg" alt="" width="960" height="320" data-connect-asset="despliegue|-flujo|svg" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/connect-english/despliegue-es.mmd" data-connect-asset="despliegue||mmd" download data-i18n="connect.editable">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+            </div>
+            <p class="rec-source" data-i18n="connect.source">La colección se basa en los módulos y datos del código de Connect English.</p>
+          </section>
+
+          <div class="project-kpis">
+            <div class="kpi-box">
+              <span class="kpi-num" data-i18n="connect.kpiValue0">6.010</span>
+              <span class="kpi-lbl" data-i18n="connect.kpiCards">Fichas de estudio</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-num" data-i18n="connect.kpiValue1">5</span>
+              <span class="kpi-lbl" data-i18n="connect.kpiSections">Secciones de aprendizaje</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-num" data-i18n="connect.kpiValue2">80</span>
+              <span class="kpi-lbl" data-i18n="connect.kpiCategories">Categorías de frases</span>
+            </div>
+          </div>
+
+          <section class="project-tech-specs" aria-labelledby="connect-doc-title">
+            <h2 id="connect-doc-title" data-i18n="connect.doc">Documentación técnica</h2>
+            <p class="doc-hero-quote" data-i18n-html="connect.overview"><strong>Connect English</strong> organiza la práctica en sesiones cortas de lectura, memoria y escucha. Las fichas se incluyen en la aplicación, la pronunciación usa las voces del navegador y el avance se guarda en el dispositivo.</p>
+            <section class="doc-section-card">
+              <div class="doc-section-header">
+                <div class="doc-section-title-wrap">
+                  <span aria-hidden="true">🏛️</span>
+                  <h3 class="doc-section-title" data-i18n="connect.topology">Topología de infraestructura y conexiones</h3>
+                </div>
+                <span class="doc-section-tag" data-i18n="connect.topologyTag">Arquitectura de integración</span>
+              </div>
+              <div class="doc-server-grid">
+                <div class="doc-server-card">
+                  <div class="doc-server-name"><span aria-hidden="true">📱</span> <span data-i18n="connect.infraName0">Interfaz de estudio</span></div>
+                  <div class="doc-server-role" data-i18n="connect.infraRole0">HTML · JavaScript · Tailwind CSS</div>
+                  <div class="doc-server-desc" data-i18n="connect.infraDesc0">Menú de ejercicios y tarjetas adaptables al móvil, con búsqueda, filtros y controles de audio.</div>
+                </div>
+                <div class="doc-server-card">
+                  <div class="doc-server-name"><span aria-hidden="true">📚</span> <span data-i18n="connect.infraName1">Datos de aprendizaje</span></div>
+                  <div class="doc-server-role" data-i18n="connect.infraRole1">data.js · manual-data.js</div>
+                  <div class="doc-server-desc" data-i18n="connect.infraDesc1">Las frases originales y las fichas A2–B1 se incluyen en la compilación y se consultan en el navegador.</div>
+                </div>
+                <div class="doc-server-card">
+                  <div class="doc-server-name"><span aria-hidden="true">💾</span> <span data-i18n="connect.infraName2">Estado en el dispositivo</span></div>
+                  <div class="doc-server-role" data-i18n="connect.infraRole2">localStorage · IndexedDB</div>
+                  <div class="doc-server-desc" data-i18n="connect.infraDesc2">Favoritos, posición y ajustes de voz se guardan en localStorage. IndexedDB conserva las sesiones para sumar el tiempo de uso.</div>
+                </div>
+                <div class="doc-server-card">
+                  <div class="doc-server-name"><span aria-hidden="true">☁️</span> <span data-i18n="connect.infraName3">Distribución de la PWA</span></div>
+                  <div class="doc-server-role" data-i18n="connect.infraRole3">GitHub · Node.js · Render</div>
+                  <div class="doc-server-desc" data-i18n="connect.infraDesc3">La compilación publica los recursos estáticos. Un service worker prepara la caché y coordina las actualizaciones.</div>
+                </div>
+              </div>
+            </section>
+
+            <section class="doc-section-card">
+              <div class="doc-section-header">
+                <div class="doc-section-title-wrap">
+                  <span aria-hidden="true">📦</span>
+                  <h3 class="doc-section-title" data-i18n="connect.modules">Catálogo de módulos funcionales</h3>
+                </div>
+                <span class="doc-section-tag" data-i18n="connect.modulesTag">Arquitectura de software</span>
+              </div>
+              <div class="doc-modules-grid">
+                <div class="doc-module-card">
+                  <div class="doc-module-top">
+                    <span class="doc-module-num" aria-hidden="true">1</span>
+                    <code class="doc-module-file">index.html</code>
+                  </div>
+                  <h4 class="doc-module-name" data-i18n="connect.moduleName0">Menú e interfaz móvil</h4>
+                  <p class="doc-module-desc" data-i18n="connect.moduleDesc0">Presenta las cinco secciones, los controles de estudio y el acceso a la instalación.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top">
+                    <span class="doc-module-num" aria-hidden="true">2</span>
+                    <code class="doc-module-file">app.js</code>
+                  </div>
+                  <h4 class="doc-module-name" data-i18n="connect.moduleName1">Motor de estudio</h4>
+                  <p class="doc-module-desc" data-i18n="connect.moduleDesc1">Filtra fichas, revela traducciones, gestiona favoritos y retoma cada sección. Integra la Web Speech API para lectura individual y manos libres.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top">
+                    <span class="doc-module-num" aria-hidden="true">3</span>
+                    <code class="doc-module-file">data.js</code>
+                  </div>
+                  <h4 class="doc-module-name" data-i18n="connect.moduleName2">Frases por categoría</h4>
+                  <p class="doc-module-desc" data-i18n="connect.moduleDesc2">Contiene 2.010 frases y sus traducciones distribuidas en 80 categorías.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top">
+                    <span class="doc-module-num" aria-hidden="true">4</span>
+                    <code class="doc-module-file">manual-data.js</code>
+                  </div>
+                  <h4 class="doc-module-name" data-i18n="connect.moduleName3">Fichas del manual A2–B1</h4>
+                  <p class="doc-module-desc" data-i18n="connect.moduleDesc3">Contiene 4.000 ejemplos de construcción, tiempos verbales, vocabulario y preguntas con respuestas modelo cuando proceden.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top">
+                    <span class="doc-module-num" aria-hidden="true">5</span>
+                    <code class="doc-module-file">import_manual.py</code>
+                  </div>
+                  <h4 class="doc-module-name" data-i18n="connect.moduleName4">Importación de contenido</h4>
+                  <p class="doc-module-desc" data-i18n="connect.moduleDesc4">Transforma el manual Excel en datos JavaScript listos para la aplicación.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top">
+                    <span class="doc-module-num" aria-hidden="true">6</span>
+                    <code class="doc-module-file">usage-timer.js</code>
+                  </div>
+                  <h4 class="doc-module-name" data-i18n="connect.moduleName5">Tiempo de estudio</h4>
+                  <p class="doc-module-desc" data-i18n="connect.moduleDesc5">Cuenta la actividad visible o con manos libres y persiste el tiempo acumulado en IndexedDB.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top">
+                    <span class="doc-module-num" aria-hidden="true">7</span>
+                    <code class="doc-module-file">pwa.js</code>
+                  </div>
+                  <h4 class="doc-module-name" data-i18n="connect.moduleName6">Instalación y aviso de actualización</h4>
+                  <p class="doc-module-desc" data-i18n="connect.moduleDesc6">Gestiona la instalación disponible en el navegador y ofrece activar la nueva versión descargada.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top">
+                    <span class="doc-module-num" aria-hidden="true">8</span>
+                    <code class="doc-module-file">sw.js</code>
+                  </div>
+                  <h4 class="doc-module-name" data-i18n="connect.moduleName7">Caché sin conexión</h4>
+                  <p class="doc-module-desc" data-i18n="connect.moduleDesc7">Precarga interfaz, fuentes, iconos y fichas para servir una versión coherente sin conexión.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top">
+                    <span class="doc-module-num" aria-hidden="true">9</span>
+                    <code class="doc-module-file">build.cjs</code>
+                  </div>
+                  <h4 class="doc-module-name" data-i18n="connect.moduleName8">Compilación y versionado</h4>
+                  <p class="doc-module-desc" data-i18n="connect.moduleDesc8">Prepara los recursos públicos en dist y genera la clave de caché a partir de la versión y los archivos publicados.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="doc-section-card">
+              <div class="doc-section-header">
+                <div class="doc-section-title-wrap">
+                  <span aria-hidden="true">⚡</span>
+                  <h3 class="doc-section-title" data-i18n="connect.pipeline">Flujo operativo de estudio</h3>
+                </div>
+                <span class="doc-section-tag" data-i18n="connect.pipelineTag">Ciclo de estudio</span>
+              </div>
+              <div class="pipeline-track">
+                <div class="pipeline-step">
+                  <span class="pipeline-step-badge" aria-hidden="true">1</span>
+                  <span class="pipeline-step-title" data-i18n="connect.stepName0">Elegir ejercicio</span>
+                  <span class="pipeline-step-desc" data-i18n="connect.stepDesc0">Abre una de las cinco secciones.</span>
+                </div>
+                <div class="pipeline-step">
+                  <span class="pipeline-step-badge" aria-hidden="true">2</span>
+                  <span class="pipeline-step-title" data-i18n="connect.stepName1">Buscar o continuar</span>
+                  <span class="pipeline-step-desc" data-i18n="connect.stepDesc1">Aplica filtros o recupera el último punto de estudio.</span>
+                </div>
+                <div class="pipeline-step">
+                  <span class="pipeline-step-badge" aria-hidden="true">3</span>
+                  <span class="pipeline-step-title" data-i18n="connect.stepName2">Practicar</span>
+                  <span class="pipeline-step-desc" data-i18n="connect.stepDesc2">Lee o escucha en inglés y revela la traducción cuando quieras.</span>
+                </div>
+                <div class="pipeline-step">
+                  <span class="pipeline-step-badge" aria-hidden="true">4</span>
+                  <span class="pipeline-step-title" data-i18n="connect.stepName3">Guardar avance</span>
+                  <span class="pipeline-step-desc" data-i18n="connect.stepDesc3">Actualiza la posición y permite marcar la ficha como favorita.</span>
+                </div>
+                <div class="pipeline-step">
+                  <span class="pipeline-step-badge" aria-hidden="true">5</span>
+                  <span class="pipeline-step-title" data-i18n="connect.stepName4">Seguir repasando</span>
+                  <span class="pipeline-step-desc" data-i18n="connect.stepDesc4">Avanza a la siguiente ficha o usa el modo manos libres.</span>
+                </div>
+              </div>
+              <h4 class="doc-section-title" id="connect-flow-title" data-i18n="connect.flowTitle">Diagrama general de flujo</h4>
+              <p data-i18n="connect.flowDesc">Del catálogo de ejercicios al repaso, la pronunciación, la persistencia local y la caché sin conexión.</p>
+              <a class="rec-image" href="images/projects/connect-english/flujo-general-es.svg" data-connect-lightbox="connect.flowTitle" data-connect-asset="flujo-general||svg" aria-labelledby="connect-flow-title connect-flow-expand">
+                <img src="images/projects/connect-english/flujo-general-es.svg" alt="" width="1280" height="632" data-connect-asset="flujo-general||svg" loading="lazy" decoding="async">
+                <span id="connect-flow-expand" data-i18n="connect.flowExpand">Ampliar diagrama de flujo</span>
+              </a>
+              <div><a class="btn btn-secondary btn-sm" href="images/projects/connect-english/flujo-general-es.mmd" data-connect-asset="flujo-general||mmd" download data-i18n="connect.editable">Descargar diagrama editable (Mermaid)</a></div>
+            </section>
+
+            <section class="doc-section-card">
+              <div class="doc-section-header">
+                <div class="doc-section-title-wrap">
+                  <span aria-hidden="true">🎯</span>
+                  <h3 class="doc-section-title" data-i18n="connect.rules">Reglas de aprendizaje y persistencia</h3>
+                </div>
+                <span class="doc-section-tag" data-i18n="connect.rulesTag">Lógica operativa</span>
+              </div>
+              <div class="doc-rules-grid">
+                <div class="doc-rule-card rule-soap">
+                  <h4 class="doc-rule-header"><span aria-hidden="true">🔖</span> <span data-i18n="connect.ruleName0">Avance por sección</span></h4>
+                  <p class="doc-rule-desc" data-i18n="connect.ruleDesc0">Al volver a una sección, la app propone la ficha siguiente a la última visitada y permite comenzar de nuevo.</p>
+                </div>
+                <div class="doc-rule-card rule-mssql">
+                  <h4 class="doc-rule-header"><span aria-hidden="true">🎧</span> <span data-i18n="connect.ruleName1">Audio según el dispositivo</span></h4>
+                  <p class="doc-rule-desc" data-i18n="connect.ruleDesc1">El navegador permite elegir las voces disponibles y configurar la velocidad y las pausas de reproducción.</p>
+                </div>
+                <div class="doc-rule-card rule-backoff">
+                  <h4 class="doc-rule-header"><span aria-hidden="true">📘</span> <span data-i18n="connect.ruleName2">Traducciones pendientes</span></h4>
+                  <p class="doc-rule-desc" data-i18n="connect.ruleDesc2">Las entradas de vocabulario sin traducción en el manual se identifican como pendientes.</p>
+                </div>
+              </div>
+            </section>
+
+            <section class="doc-section-card">
+              <div class="doc-section-header">
+                <div class="doc-section-title-wrap">
+                  <span aria-hidden="true">🔒</span>
+                  <h3 class="doc-section-title" data-i18n="connect.security">Acceso, privacidad y actualizaciones</h3>
+                </div>
+                <span class="doc-section-tag" data-i18n="connect.securityTag">Distribución de la PWA</span>
+              </div>
+              <div class="doc-rules-grid">
+                <div class="doc-rule-card rule-soap">
+                  <h4 class="doc-rule-header"><span aria-hidden="true">🔐</span> <span data-i18n="connect.privacyName0">Preferencias locales</span></h4>
+                  <p class="doc-rule-desc" data-i18n="connect.privacyDesc0">El avance, los favoritos y el tiempo se conservan en el navegador o la PWA instalada, sin iniciar sesión.</p>
+                </div>
+                <div class="doc-rule-card rule-mssql">
+                  <h4 class="doc-rule-header"><span aria-hidden="true">📶</span> <span data-i18n="connect.privacyName1">Caché inicial</span></h4>
+                  <p class="doc-rule-desc" data-i18n="connect.privacyDesc1">La primera carga con conexión prepara las fichas. Abrir la PWA sin conexión requiere que esa preparación haya terminado.</p>
+                </div>
+                <div class="doc-rule-card rule-backoff">
+                  <h4 class="doc-rule-header"><span aria-hidden="true">🔄</span> <span data-i18n="connect.privacyName2">Actualización coordinada</span></h4>
+                  <p class="doc-rule-desc" data-i18n="connect.privacyDesc2">El service worker conserva un paquete coherente y la interfaz ofrece aplicar una nueva versión cuando está disponible.</p>
+                </div>
+              </div>
+            </section>
+
+            <div><a class="btn btn-secondary btn-sm" href="images/projects/connect-english/documentacion-es.md" data-connect-asset="documentacion||md" download data-i18n="connect.docDownload">Descargar documentación (Markdown)</a></div>
+          </section>
+
+          <div class="tech-tags" aria-label="Tecnologías utilizadas" data-i18n-aria="connect.stack">
+            <span class="tech-badge"><img src="images/logos/javascript.svg" class="tech-icon" alt="" loading="lazy"><span>JavaScript</span></span>
+            <span class="tech-badge"><span>HTML</span></span>
+            <span class="tech-badge"><span>Tailwind CSS</span></span>
+            <span class="tech-badge"><span>Web Speech API</span></span>
+            <span class="tech-badge"><span>IndexedDB</span></span>
+            <span class="tech-badge"><span>Service Worker</span></span>
+            <span class="tech-badge"><img src="images/logos/python.svg" class="tech-icon" alt="" loading="lazy"><span>Python</span></span>
+            <span class="tech-badge"><img src="images/logos/nodejs.svg" class="tech-icon" alt="" loading="lazy"><span>Node.js</span></span>
+            <span class="tech-badge"><img src="images/logos/render.svg" class="tech-icon" alt="" loading="lazy"><span>Render</span></span>
+          </div>
+
+          <div class="project-drawer-action">
+            <button type="button" class="btn-drawer-toggle" onclick="toggleTechDrawer('drawer-connect', this)" aria-expanded="false" aria-controls="drawer-connect">
+              <span class="btn-drawer-left">
+                <span class="btn-drawer-icon">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+                </span>
+                <span class="btn-drawer-text" data-i18n="projects.drawerExpand">Desplegar Aspectos Técnicos Clave</span>
+              </span>
+              <svg class="btn-drawer-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="project-tech-drawer" id="drawer-connect">
+          <div class="drawer-inner">
+            <div class="project-bullets">
+              <h3 data-i18n="projects.techAspects">Aspectos Técnicos Clave</h3>
+              <ul>
+                <li data-i18n-html="connect.bullet0"><strong>Estudio activo:</strong> las fichas combinan lectura, audio, traducción bajo demanda y respuestas modelo donde corresponden.</li>
+                <li data-i18n-html="connect.bullet1"><strong>Instalación y uso sin conexión:</strong> el manifiesto y el service worker permiten preparar las fichas y abrir la app desde la pantalla de inicio.</li>
+                <li data-i18n-html="connect.bullet2"><strong>Persistencia local:</strong> posición, favoritos, ajustes y tiempo se mantienen en el dispositivo.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <nav class="project-page-nav" data-i18n-aria="connect.catalogNav" aria-label="Navegación entre proyectos">
+        <a href="proyecto-veeam-tape-monitor.html" class="project-nav-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg><span><strong data-i18n="connect.previous">Anterior</strong> · Veeam Tape Monitor</span></a>
+        <a href="proyectos.html" class="project-nav-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3h7v7H3zm11 0h7v7h-7zM3 14h7v7H3zm11 0h7v7h-7z"/></svg><span data-i18n="projects.filterAll">Todos los proyectos</span></a>
+        <a href="proyecto-facturacion.html" class="project-nav-link"><span><strong data-i18n="connect.next">Siguiente</strong> · <span data-i18n="projects.pFacName">Facturación · Hub Transversal ERP &amp; Fiscal Multi-Empresa</span></span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
+      </nav>
+
+      <aside class="project-page-cta">
+        <div class="project-page-cta-text">
+          <h4 data-i18n="connect.ctaTitle">¿Necesitas una aplicación similar?</h4>
+          <p data-i18n="connect.ctaDesc">Desarrollo de aplicaciones web instalables, herramientas de aprendizaje y experiencias para móviles.</p>
+        </div>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <a class="btn btn-primary" href="contactos.html" data-i18n="connect.ctaContact">Contactar</a>
+          <a class="btn btn-secondary" href="https://www.linkedin.com/in/carlosj-juarez/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Carlos Juárez &middot; Senior AI Full Stack Developer</p>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="connect.home">Inicio</a>
+        <a href="proyectos.html" data-i18n="nav.projects">Proyectos</a>
+        <a href="contactos.html" data-i18n="connect.contact">Contacto</a>
+        <a href="https://www.linkedin.com/in/carlosj-juarez/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/cjjb1" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" onclick="event.stopPropagation()">
+      <div class="lightbox-header">
+        <h4 id="lightbox-title" data-i18n="lightbox.defaultTitle">Infografía de Arquitectura Técnica</h4>
+        <div class="lightbox-controls">
+          <a id="lightbox-download" href="#" target="_blank" class="btn-lightbox-action" data-i18n-title="lightbox.openOriginal" title="Abrir original" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            <span data-i18n="lightbox.openOriginal">Abrir original</span>
+          </a>
+          <button class="lightbox-close" onclick="closeLightbox()" data-i18n-aria="connect.close" aria-label="Cerrar imagen">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script src="translations.js?v=20"></script>
+  <script src="connect-english.js?v=1"></script>
+  <script src="script.js?v=6"></script>
+</body>
+</html>
