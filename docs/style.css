@@ -3726,6 +3726,12 @@ img.render-symbol {
   filter: invert(1);
 }
 
+.carousel-logo.ni-daqmx-carousel-logo {
+  padding: 3px;
+  background: #fff;
+  border-radius: 6px;
+}
+
 .carousel-logo[src$="zapier-wordmark.png"] {
   width: 96px;
   object-fit: cover;
