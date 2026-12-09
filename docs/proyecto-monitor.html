@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Monitor | Carlos Juárez</title>
+  <meta name="description" content="Monitor es un proyecto end-to-end de telemetría y visualización de rotativas industriales mediante Rust, MySQL y PHP.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="reclamaciones.css?v=1">
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('portfolio-theme');
+      if (savedTheme) {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+</head>
+<body class="project-page-body" data-page="monitor">
+
+  <!-- Header / Barra de Navegación -->
+  <header class="header">
+    <nav class="nav-container">
+      <a href="index.html" class="logo" data-i18n-title="monitor.home" title="Inicio">
+        <span class="logo-mark">&lt;Carlos Juárez/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="proyectos.html" class="btn-nav" style="background: rgba(24, 139, 246, 0.2); font-weight: 600;"><span data-i18n="monitor.back">Volver al catálogo</span></a></li>
+        <li><a href="index.html#about" data-i18n="nav.about">Perfil</a></li>
+        <li><a href="credentials.html" data-i18n="nav.credentials">CV - Master IA</a></li>
+        <li><a href="index.html#metrics" data-i18n="nav.metrics">Impacto</a></li>
+        <li><a href="index.html#skills" data-i18n="nav.stack">Stack</a></li>
+        <li><a href="contactos.html" data-i18n="nav.contact">Contactos</a></li>
+      </ul>
+      <div class="nav-controls">
+        <button id="lang-toggle" class="lang-toggle-btn" aria-label="Cambiar idioma a Inglés / Switch to English" title="Alternar idioma (ES / EN)">
+          <span class="lang-code es active" data-lang="es">ES</span>
+          <span class="lang-divider">/</span>
+          <span class="lang-code en" data-lang="en">EN</span>
+        </button>
+        <a href="https://www.linkedin.com/in/carlosj-juarez/" target="_blank" rel="noopener noreferrer" class="theme-toggle-btn" aria-label="Perfil de LinkedIn" title="Ver perfil en LinkedIn">
+          <img src="images/logos/linkedin.svg" alt="LinkedIn" style="width: 18px; height: 18px; display: block;" />
+        </a>
+        <button id="theme-toggle" class="theme-toggle-btn" aria-label="Cambiar a modo diurno o nocturno" title="Alternar modo diurno / nocturno">
+          <svg class="theme-icon theme-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon theme-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú de navegación">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <section class="project-page-hero">
+    <div class="container">
+      <nav class="project-breadcrumb" aria-label="Ruta de navegación">
+        <a href="index.html" data-i18n="monitor.home">Inicio</a>
+        <span aria-hidden="true">&rsaquo;</span>
+        <a href="proyectos.html" data-i18n="nav.projects">Proyectos</a>
+        <span aria-hidden="true">&rsaquo;</span>
+        <span aria-current="page">Monitor</span>
+      </nav>
+      <a href="proyectos.html" class="btn btn-secondary btn-sm" data-i18n="monitor.back">Volver al catálogo</a>
+    </div>
+  </section>
+
+
+  <main class="project-page-main">
+    <div class="container">
+      <article class="project-item" id="project-monitor">
+        <div class="project-info">
+          <div class="project-top">
+            <span class="badge-cat" data-i18n="monitor.cat">Producción industrial</span>
+            <span class="status-indicator" data-i18n="monitor.status">Aplicación interna</span>
+            <span class="project-participation" data-i18n="projects.participationEndToEnd">end-to-end</span>
+          </div>
+          <h1 class="project-name"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9-6-18-3 9H2"/></svg> Monitor</h1>
+          <p class="project-pitch" data-i18n-html="monitor.pitch">Plataforma web de <strong>monitorización de rotativas</strong> que muestra el estado de los trabajos, tiempos de operación y parada, impresiones brutas y netas y velocidad. Integra la captura industrial en <strong>Rust</strong> con <strong>IBM i, MySQL y un visor PHP</strong>.</p>
+          <div class="project-previews-grid">
+            <a class="project-preview-card" href="images/projects/monitor/panel-es.svg" data-monitor-zoom="monitor.preview" data-monitor-file="panel.svg"><div class="preview-thumb-wrap"><img src="images/projects/monitor/panel-es.svg" alt="" data-monitor-file="panel.svg"></div><div class="preview-card-info"><h3 class="preview-card-title" data-i18n="monitor.preview">Panel operativo</h3><p class="preview-card-desc" data-i18n="monitor.previewDesc">Vista ilustrativa con datos de ejemplo. Resume operación, tirada, velocidades y estado por rotativa.</p><span class="preview-card-link" data-i18n="monitor.expand">Ampliar lámina</span></div></a>
+            <a class="project-preview-card" href="images/projects/monitor/arquitectura-sketchnote.webp" data-monitor-zoom="monitor.arch"><div class="preview-thumb-wrap"><img src="images/projects/monitor/arquitectura-sketchnote.webp" alt=""></div><div class="preview-card-info"><h3 class="preview-card-title" data-i18n="monitor.arch">Arquitectura técnica</h3><p class="preview-card-desc" data-i18n="monitor.archDesc">De las señales de máquina al panel web.</p><span class="preview-card-link" data-i18n="monitor.expand">Ampliar lámina</span></div></a>
+            <a class="project-preview-card" href="images/projects/monitor/flujo-general-es.svg" data-monitor-zoom="monitor.flowTitle" data-monitor-file="flujo-general.svg"><div class="preview-thumb-wrap"><img src="images/projects/monitor/flujo-general-es.svg" alt="" data-monitor-file="flujo-general.svg"></div><div class="preview-card-info"><h3 class="preview-card-title" data-i18n="monitor.flowTitle">Diagrama general de flujo</h3><p class="preview-card-desc" data-i18n="monitor.flowDesc">Recorrido de la telemetría y del contexto de producción, desde la planta hasta el navegador.</p><span class="preview-card-link" data-i18n="monitor.flowExpand">Ampliar diagrama</span></div></a>
+          </div>
+
+          <section class="rec-gallery" aria-labelledby="monitor-gallery-title">
+            <div class="rec-intro">
+              <h2 id="monitor-gallery-title" data-i18n="monitor.gallery">Colección visual</h2>
+              <p data-i18n="monitor.galleryIntro">Ocho láminas manuscritas. Cada una incluye un diagrama de flujo y su fuente editable en Mermaid.</p>
+            </div>
+            <nav class="rec-index" data-i18n-aria="monitor.sheetsIndex" aria-label="Índice de láminas">
+              <a href="#lamina-arquitectura" data-i18n="monitor.title-arquitectura">Arquitectura de extremo a extremo</a>
+              <a href="#lamina-captura" data-i18n="monitor.title-captura">Captura de señales y velocidad</a>
+              <a href="#lamina-encargos" data-i18n="monitor.title-encargos">Encargos, pliegos y planificación</a>
+              <a href="#lamina-contadores" data-i18n="monitor.title-contadores">Bruto, neto y previsto</a>
+              <a href="#lamina-estados" data-i18n="monitor.title-estados">Estados, tiempos y paradas</a>
+              <a href="#lamina-historico" data-i18n="monitor.title-historico">Curva histórica de velocidad</a>
+              <a href="#lamina-panel" data-i18n="monitor.title-panel">Panel de producción en vivo</a>
+              <a href="#lamina-operacion" data-i18n="monitor.title-operacion">Operación y despliegue</a>
+            </nav>
+            <div class="rec-grid">
+              <article class="rec-card" id="lamina-arquitectura">
+                <div class="rec-card-heading"><h3 id="title-arquitectura" data-i18n="monitor.title-arquitectura">Arquitectura de extremo a extremo</h3></div>
+                <a class="rec-image" href="images/projects/monitor/arquitectura-sketchnote.webp" data-monitor-zoom="monitor.title-arquitectura" aria-labelledby="expand-arquitectura title-arquitectura">
+                  <img src="images/projects/monitor/arquitectura-sketchnote.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+                  <span id="expand-arquitectura" data-i18n="monitor.expand">Ampliar lámina</span>
+                </a>
+                <p id="desc-arquitectura" data-i18n="monitor.desc-arquitectura">Desde la señal de la rotativa hasta el navegador, con SeQeL como capturador industrial y MySQL como punto de intercambio.</p>
+                <details>
+                  <summary data-i18n="monitor.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/monitor/arquitectura-flujo-es.svg" data-monitor-file="arquitectura-flujo.svg" target="_blank" rel="noopener" aria-labelledby="title-arquitectura desc-arquitectura">
+                    <img src="images/projects/monitor/arquitectura-flujo-es.svg" data-monitor-file="arquitectura-flujo.svg" alt="" width="960" height="250" loading="lazy">
+                  </a>
+                  <a href="images/projects/monitor/arquitectura-flujo-es.mmd" data-monitor-file="arquitectura-flujo.mmd" download data-i18n="monitor.editable">Descargar fuente Mermaid</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-captura">
+                <div class="rec-card-heading"><h3 id="title-captura" data-i18n="monitor.title-captura">Captura de señales y velocidad</h3></div>
+                <a class="rec-image" href="images/projects/monitor/captura-sketchnote.webp" data-monitor-zoom="monitor.title-captura" aria-labelledby="expand-captura title-captura">
+                  <img src="images/projects/monitor/captura-sketchnote.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+                  <span id="expand-captura" data-i18n="monitor.expand">Ampliar lámina</span>
+                </a>
+                <p id="desc-captura" data-i18n="monitor.desc-captura">NI-DAQmx recoge el contador y la señal digital de pliego bueno. SeQeL calcula la velocidad instantánea en ventanas de 5 segundos.</p>
+                <details>
+                  <summary data-i18n="monitor.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/monitor/captura-flujo-es.svg" data-monitor-file="captura-flujo.svg" target="_blank" rel="noopener" aria-labelledby="title-captura desc-captura">
+                    <img src="images/projects/monitor/captura-flujo-es.svg" data-monitor-file="captura-flujo.svg" alt="" width="960" height="250" loading="lazy">
+                  </a>
+                  <a href="images/projects/monitor/captura-flujo-es.mmd" data-monitor-file="captura-flujo.mmd" download data-i18n="monitor.editable">Descargar fuente Mermaid</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-encargos">
+                <div class="rec-card-heading"><h3 id="title-encargos" data-i18n="monitor.title-encargos">Encargos, pliegos y planificación</h3></div>
+                <a class="rec-image" href="images/projects/monitor/encargos-sketchnote.webp" data-monitor-zoom="monitor.title-encargos" aria-labelledby="expand-encargos title-encargos">
+                  <img src="images/projects/monitor/encargos-sketchnote.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+                  <span id="expand-encargos" data-i18n="monitor.expand">Ampliar lámina</span>
+                </a>
+                <p id="desc-encargos" data-i18n="monitor.desc-encargos">SeQeL obtiene el encargo y el pliego de IBM i por ODBC. La ficha de máquina muestra operación, formato y previsto junto a la producción.</p>
+                <details>
+                  <summary data-i18n="monitor.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/monitor/encargos-flujo-es.svg" data-monitor-file="encargos-flujo.svg" target="_blank" rel="noopener" aria-labelledby="title-encargos desc-encargos">
+                    <img src="images/projects/monitor/encargos-flujo-es.svg" data-monitor-file="encargos-flujo.svg" alt="" width="960" height="250" loading="lazy">
+                  </a>
+                  <a href="images/projects/monitor/encargos-flujo-es.mmd" data-monitor-file="encargos-flujo.mmd" download data-i18n="monitor.editable">Descargar fuente Mermaid</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-contadores">
+                <div class="rec-card-heading"><h3 id="title-contadores" data-i18n="monitor.title-contadores">Bruto, neto y previsto</h3></div>
+                <a class="rec-image" href="images/projects/monitor/contadores-sketchnote.webp" data-monitor-zoom="monitor.title-contadores" aria-labelledby="expand-contadores title-contadores">
+                  <img src="images/projects/monitor/contadores-sketchnote.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+                  <span id="expand-contadores" data-i18n="monitor.expand">Ampliar lámina</span>
+                </a>
+                <p id="desc-contadores" data-i18n="monitor.desc-contadores">El bruto recoge las impresiones acumuladas. El neto representa la producción contabilizada como buena y el previsto aporta la referencia del trabajo.</p>
+                <details>
+                  <summary data-i18n="monitor.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/monitor/contadores-flujo-es.svg" data-monitor-file="contadores-flujo.svg" target="_blank" rel="noopener" aria-labelledby="title-contadores desc-contadores">
+                    <img src="images/projects/monitor/contadores-flujo-es.svg" data-monitor-file="contadores-flujo.svg" alt="" width="960" height="250" loading="lazy">
+                  </a>
+                  <a href="images/projects/monitor/contadores-flujo-es.mmd" data-monitor-file="contadores-flujo.mmd" download data-i18n="monitor.editable">Descargar fuente Mermaid</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-estados">
+                <div class="rec-card-heading"><h3 id="title-estados" data-i18n="monitor.title-estados">Estados, tiempos y paradas</h3></div>
+                <a class="rec-image" href="images/projects/monitor/estados-sketchnote.webp" data-monitor-zoom="monitor.title-estados" aria-labelledby="expand-estados title-estados">
+                  <img src="images/projects/monitor/estados-sketchnote.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+                  <span id="expand-estados" data-i18n="monitor.expand">Ampliar lámina</span>
+                </a>
+                <p id="desc-estados" data-i18n="monitor.desc-estados">Las transiciones se guardan como eventos. El panel resume hora, duración y observaciones de los cambios recientes por máquina.</p>
+                <details>
+                  <summary data-i18n="monitor.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/monitor/estados-flujo-es.svg" data-monitor-file="estados-flujo.svg" target="_blank" rel="noopener" aria-labelledby="title-estados desc-estados">
+                    <img src="images/projects/monitor/estados-flujo-es.svg" data-monitor-file="estados-flujo.svg" alt="" width="960" height="250" loading="lazy">
+                  </a>
+                  <a href="images/projects/monitor/estados-flujo-es.mmd" data-monitor-file="estados-flujo.mmd" download data-i18n="monitor.editable">Descargar fuente Mermaid</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-historico">
+                <div class="rec-card-heading"><h3 id="title-historico" data-i18n="monitor.title-historico">Curva histórica de velocidad</h3></div>
+                <a class="rec-image" href="images/projects/monitor/historico-sketchnote.webp" data-monitor-zoom="monitor.title-historico" aria-labelledby="expand-historico title-historico">
+                  <img src="images/projects/monitor/historico-sketchnote.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+                  <span id="expand-historico" data-i18n="monitor.expand">Ampliar lámina</span>
+                </a>
+                <p id="desc-historico" data-i18n="monitor.desc-historico">PHP combina eventos y muestras de velocidad. El navegador superpone las lecturas en vivo donde hay cobertura y muestra ventanas de 1, 8 o 24 horas.</p>
+                <details>
+                  <summary data-i18n="monitor.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/monitor/historico-flujo-es.svg" data-monitor-file="historico-flujo.svg" target="_blank" rel="noopener" aria-labelledby="title-historico desc-historico">
+                    <img src="images/projects/monitor/historico-flujo-es.svg" data-monitor-file="historico-flujo.svg" alt="" width="960" height="250" loading="lazy">
+                  </a>
+                  <a href="images/projects/monitor/historico-flujo-es.mmd" data-monitor-file="historico-flujo.mmd" download data-i18n="monitor.editable">Descargar fuente Mermaid</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-panel">
+                <div class="rec-card-heading"><h3 id="title-panel" data-i18n="monitor.title-panel">Panel de producción en vivo</h3></div>
+                <a class="rec-image" href="images/projects/monitor/panel-sketchnote.webp" data-monitor-zoom="monitor.title-panel" aria-labelledby="expand-panel title-panel">
+                  <img src="images/projects/monitor/panel-sketchnote.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+                  <span id="expand-panel" data-i18n="monitor.expand">Ampliar lámina</span>
+                </a>
+                <p id="desc-panel" data-i18n="monitor.desc-panel">La API JSON entrega el estado de todas las rotativas en un sondeo. El panel compara la velocidad actual con la requerida cuando existe una referencia.</p>
+                <details>
+                  <summary data-i18n="monitor.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/monitor/panel-flujo-es.svg" data-monitor-file="panel-flujo.svg" target="_blank" rel="noopener" aria-labelledby="title-panel desc-panel">
+                    <img src="images/projects/monitor/panel-flujo-es.svg" data-monitor-file="panel-flujo.svg" alt="" width="960" height="250" loading="lazy">
+                  </a>
+                  <a href="images/projects/monitor/panel-flujo-es.mmd" data-monitor-file="panel-flujo.mmd" download data-i18n="monitor.editable">Descargar fuente Mermaid</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-operacion">
+                <div class="rec-card-heading"><h3 id="title-operacion" data-i18n="monitor.title-operacion">Operación y despliegue</h3></div>
+                <a class="rec-image" href="images/projects/monitor/operacion-sketchnote.webp" data-monitor-zoom="monitor.title-operacion" aria-labelledby="expand-operacion title-operacion">
+                  <img src="images/projects/monitor/operacion-sketchnote.webp" alt="" width="1672" height="941" loading="lazy" decoding="async">
+                  <span id="expand-operacion" data-i18n="monitor.expand">Ampliar lámina</span>
+                </a>
+                <p id="desc-operacion" data-i18n="monitor.desc-operacion">El capturador Windows se configura por planta. El visor PHP sobre IIS consulta MySQL en modo de solo lectura y puede reconstruir el histórico con eventos si faltan muestras.</p>
+                <details>
+                  <summary data-i18n="monitor.flow">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/monitor/operacion-flujo-es.svg" data-monitor-file="operacion-flujo.svg" target="_blank" rel="noopener" aria-labelledby="title-operacion desc-operacion">
+                    <img src="images/projects/monitor/operacion-flujo-es.svg" data-monitor-file="operacion-flujo.svg" alt="" width="960" height="250" loading="lazy">
+                  </a>
+                  <a href="images/projects/monitor/operacion-flujo-es.mmd" data-monitor-file="operacion-flujo.mmd" download data-i18n="monitor.editable">Descargar fuente Mermaid</a>
+                </details>
+              </article>
+            </div>
+            <p class="rec-source" data-i18n="monitor.source">Las láminas y la vista del panel usan datos ilustrativos.</p>
+          </section>
+
+          <div class="project-kpis">
+            <div class="kpi-box"><span class="kpi-num">6</span><span class="kpi-lbl" data-i18n="monitor.presses">Rotativas monitorizadas</span></div>
+            <div class="kpi-box"><span class="kpi-num">15 s</span><span class="kpi-lbl" data-i18n="monitor.refresh">Sondeo del panel</span></div>
+            <div class="kpi-box"><span class="kpi-num">24 h</span><span class="kpi-lbl" data-i18n="monitor.windows">Ventana histórica máxima</span></div>
+          </div>
+
+          <section class="project-tech-specs" aria-labelledby="monitor-doc-title">
+            <h2 id="monitor-doc-title" data-i18n="monitor.doc">Documentación técnica</h2>
+            <p class="doc-hero-quote" data-i18n-html="monitor.overview"><strong>Monitor</strong> separa la adquisición industrial de la consulta web. La aplicación de planta conserva el estado actual y el historial de eventos. El visor reúne esos datos con las referencias del trabajo y los presenta en una vista adaptada a sala y móvil.</p>
+            <section class="doc-section-card">
+              <div class="doc-section-header"><div class="doc-section-title-wrap"><span aria-hidden="true">🏛️</span><h3 class="doc-section-title" data-i18n="monitor.topology">Topología de infraestructura y conexiones</h3></div><span class="doc-section-tag" data-i18n="monitor.topologyTag">Arquitectura de integración</span></div>
+              <div class="doc-server-grid">
+<div class="doc-server-card"><div class="doc-server-name" data-i18n="monitor.infra0Name">Captura de planta</div><div class="doc-server-role">NI-DAQmx · Windows</div><div class="doc-server-desc" data-i18n="monitor.infra0Desc">Lee el contador de impresiones y la línea digital de pliego bueno mediante la biblioteca del fabricante.</div></div>
+<div class="doc-server-card"><div class="doc-server-name" data-i18n="monitor.infra1Name">SeQeL</div><div class="doc-server-role">Rust · IBM i · ODBC</div><div class="doc-server-desc" data-i18n="monitor.infra1Desc">Interpreta señales, calcula velocidades y cruza el estado con el trabajo y la planificación de IBM i.</div></div>
+<div class="doc-server-card"><div class="doc-server-name" data-i18n="monitor.infra2Name">Persistencia operativa</div><div class="doc-server-role">MySQL</div><div class="doc-server-desc" data-i18n="monitor.infra2Desc">Separa el estado actual por máquina de los eventos, las muestras de velocidad y los tickets de producción.</div></div>
+<div class="doc-server-card"><div class="doc-server-name" data-i18n="monitor.infra3Name">Visor web</div><div class="doc-server-role">IIS · PHP · JavaScript</div><div class="doc-server-desc" data-i18n="monitor.infra3Desc">Sirve el panel y sus respuestas JSON. Canvas combina muestras en vivo y tramos reconstruidos.</div></div>
+              </div>
+            </section>
+            <section class="doc-section-card">
+              <div class="doc-section-header"><div class="doc-section-title-wrap"><span aria-hidden="true">📦</span><h3 class="doc-section-title" data-i18n="monitor.modules">Catálogo de módulos funcionales</h3></div><span class="doc-section-tag" data-i18n="monitor.modulesTag">Arquitectura de software</span></div>
+              <div class="doc-modules-grid">
+<div class="doc-module-card"><div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">1</span><code class="doc-module-file">daqmx.rs</code></div><h4 class="doc-module-name" data-i18n="monitor.module0Name">Lectura de máquina</h4><p class="doc-module-desc" data-i18n="monitor.module0Desc">Abre las tareas NI-DAQmx y obtiene contador y señal digital.</p></div>
+<div class="doc-module-card"><div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">2</span><code class="doc-module-file">maquina.rs</code></div><h4 class="doc-module-name" data-i18n="monitor.module1Name">Estado y velocidades</h4><p class="doc-module-desc" data-i18n="monitor.module1Desc">Procesa cambios de señal, bruto, neto y ventanas de velocidad.</p></div>
+<div class="doc-module-card"><div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">3</span><code class="doc-module-file">as400.rs</code></div><h4 class="doc-module-name" data-i18n="monitor.module2Name">Integración IBM i</h4><p class="doc-module-desc" data-i18n="monitor.module2Desc">Recupera operación, encargo, pliego, formato y previsto por ODBC.</p></div>
+<div class="doc-module-card"><div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">4</span><code class="doc-module-file">mysql.rs</code></div><h4 class="doc-module-name" data-i18n="monitor.module3Name">Eventos y tickets</h4><p class="doc-module-desc" data-i18n="monitor.module3Desc">Actualiza el estado actual y guarda eventos, anclas de velocidad y tickets.</p></div>
+<div class="doc-module-card"><div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">5</span><code class="doc-module-file">monitor_v4.php</code></div><h4 class="doc-module-name" data-i18n="monitor.module4Name">API del visor</h4><p class="doc-module-desc" data-i18n="monitor.module4Desc">Agrupa el estado de las máquinas, calcula tramos históricos y consulta la velocidad requerida.</p></div>
+<div class="doc-module-card"><div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">6</span><code class="doc-module-file">monitor_v4.js</code></div><h4 class="doc-module-name" data-i18n="monitor.module5Name">Panel y gráfica</h4><p class="doc-module-desc" data-i18n="monitor.module5Desc">Sondea la API y pinta series en Canvas con escala por máquina.</p></div>
+              </div>
+            </section>
+            <section class="doc-section-card">
+              <div class="doc-section-header"><div class="doc-section-title-wrap"><span aria-hidden="true">⚡</span><h3 class="doc-section-title" data-i18n="monitor.pipeline">Flujo operativo de producción</h3></div><span class="doc-section-tag" data-i18n="monitor.pipelineTag">Ciclo de vida</span></div>
+              <div class="pipeline-track">
+<div class="pipeline-step"><span class="pipeline-step-badge" aria-hidden="true">1</span><span class="pipeline-step-title" data-i18n="monitor.step0Name">Capturar</span><span class="pipeline-step-desc" data-i18n="monitor.step0Desc">Leer contador y línea de pliego bueno.</span></div>
+<div class="pipeline-step"><span class="pipeline-step-badge" aria-hidden="true">2</span><span class="pipeline-step-title" data-i18n="monitor.step1Name">Interpretar</span><span class="pipeline-step-desc" data-i18n="monitor.step1Desc">Calcular la velocidad y detectar transiciones.</span></div>
+<div class="pipeline-step"><span class="pipeline-step-badge" aria-hidden="true">3</span><span class="pipeline-step-title" data-i18n="monitor.step2Name">Contextualizar</span><span class="pipeline-step-desc" data-i18n="monitor.step2Desc">Actualizar encargo y planificación de IBM i.</span></div>
+<div class="pipeline-step"><span class="pipeline-step-badge" aria-hidden="true">4</span><span class="pipeline-step-title" data-i18n="monitor.step3Name">Persistir</span><span class="pipeline-step-desc" data-i18n="monitor.step3Desc">Guardar estado, eventos, muestras y tickets.</span></div>
+<div class="pipeline-step"><span class="pipeline-step-badge" aria-hidden="true">5</span><span class="pipeline-step-title" data-i18n="monitor.step4Name">Visualizar</span><span class="pipeline-step-desc" data-i18n="monitor.step4Desc">Servir datos JSON y actualizar el panel.</span></div>
+              </div>
+              <h4 class="doc-section-title" id="monitor-flow-title" data-i18n="monitor.flowTitle">Diagrama general de flujo</h4>
+              <p data-i18n="monitor.flowDesc">Recorrido de la telemetría y del contexto de producción, desde la planta hasta el navegador.</p>
+              <a class="rec-image" href="images/projects/monitor/flujo-general-es.svg" data-monitor-file="flujo-general.svg" data-monitor-zoom="monitor.flowTitle" aria-labelledby="monitor-flow-expand monitor-flow-title">
+                <img src="images/projects/monitor/flujo-general-es.svg" data-monitor-file="flujo-general.svg" alt="" width="1280" height="650" loading="lazy">
+                <span id="monitor-flow-expand" data-i18n="monitor.flowExpand">Ampliar diagrama</span>
+              </a>
+              <a class="btn btn-secondary btn-sm" href="images/projects/monitor/flujo-general-es.mmd" data-monitor-file="flujo-general.mmd" download data-i18n="monitor.editable">Descargar fuente Mermaid</a>
+            </section>
+            <section class="doc-section-card">
+              <div class="doc-section-header"><div class="doc-section-title-wrap"><span aria-hidden="true">📈</span><h3 class="doc-section-title" data-i18n="monitor.rules">Reglas de lectura y visualización</h3></div><span class="doc-section-tag" data-i18n="monitor.rulesTag">Lógica operativa</span></div>
+              <div class="doc-rules-grid">
+<div class="doc-rule-card rule-soap"><h4 class="doc-rule-header" data-i18n="monitor.rules0Name">Gráfica por intervalos</h4><p class="doc-rule-desc" data-i18n="monitor.rules0Desc">El histórico estima impresiones por hora a partir del incremento del contador y del tiempo entre registros. Los reinicios y picos se tratan antes del dibujo.</p></div>
+<div class="doc-rule-card rule-mssql"><h4 class="doc-rule-header" data-i18n="monitor.rules1Name">Lecturas en vivo</h4><p class="doc-rule-desc" data-i18n="monitor.rules1Desc">El navegador da prioridad a las muestras en vivo donde hay cobertura y guarda hasta seis horas de esas muestras de forma local.</p></div>
+<div class="doc-rule-card rule-backoff"><h4 class="doc-rule-header" data-i18n="monitor.rules2Name">Velocidad requerida</h4><p class="doc-rule-desc" data-i18n="monitor.rules2Desc">La referencia cruza datos de encargo con el histórico de velocidades medias por cliente, máquina, publicación y pliego.</p></div>
+              </div>
+              <a class="rec-image" href="images/projects/monitor/curva-velocidad-es.svg" data-monitor-file="curva-velocidad.svg" data-monitor-zoom="monitor.chartTitle">
+                <img src="images/projects/monitor/curva-velocidad-es.svg" data-monitor-file="curva-velocidad.svg" alt="" width="960" height="420" loading="lazy">
+                <span data-i18n="monitor.chartExpand">Ampliar gráfico</span>
+              </a>
+            </section>
+            <section class="doc-section-card">
+              <div class="doc-section-header"><div class="doc-section-title-wrap"><span aria-hidden="true">🔍</span><h3 class="doc-section-title" data-i18n="monitor.scope">Operación e integridad de datos</h3></div><span class="doc-section-tag" data-i18n="monitor.scopeTag">Alcance del visor</span></div>
+              <div class="doc-rules-grid">
+<div class="doc-rule-card rule-soap"><h4 class="doc-rule-header" data-i18n="monitor.scope0Name">Separación de responsabilidades</h4><p class="doc-rule-desc" data-i18n="monitor.scope0Desc">SeQeL escribe los datos de producción. El visor v4 consulta y presenta información en modo de solo lectura.</p></div>
+<div class="doc-rule-card rule-mssql"><h4 class="doc-rule-header" data-i18n="monitor.scope1Name">Franja histórica</h4><p class="doc-rule-desc" data-i18n="monitor.scope1Desc">Los eventos y las muestras de velocidad se guardan por separado. El visor puede reconstruir el gráfico solo con eventos si la consulta conjunta falla.</p></div>
+<div class="doc-rule-card rule-backoff"><h4 class="doc-rule-header" data-i18n="monitor.scope2Name">Vigencia de datos</h4><p class="doc-rule-desc" data-i18n="monitor.scope2Desc">La edad de la actualización permite distinguir una lectura reciente de una máquina con datos obsoletos.</p></div>
+              </div>
+            </section>
+            <a class="btn btn-secondary btn-sm" href="images/projects/monitor/documentacion-es.md" data-monitor-file="documentacion.md" download data-i18n="monitor.docDownload">Descargar documentación técnica (Markdown)</a>
+          </section>
+
+          <div class="tech-tags" aria-label="Stack tecnológico" data-i18n-aria="monitor.stack"><span class="tech-badge"><span>Rust</span></span><span class="tech-badge"><span>PHP</span></span><span class="tech-badge"><span>JavaScript</span></span><span class="tech-badge"><span>MySQL</span></span><span class="tech-badge"><span>IBM i</span></span><span class="tech-badge"><span>NI-DAQmx</span></span><span class="tech-badge"><span>ODBC</span></span><span class="tech-badge"><span>Canvas</span></span></div>
+          <div class="project-drawer-action">
+            <button type="button" class="btn-drawer-toggle" onclick="toggleTechDrawer('drawer-monitor', this)" aria-expanded="false" aria-controls="drawer-monitor">
+              <span class="btn-drawer-left"><span class="btn-drawer-text" data-i18n="projects.drawerExpand">Desplegar Aspectos Técnicos Clave</span></span>
+              <svg class="btn-drawer-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="project-tech-drawer" id="drawer-monitor">
+          <div class="drawer-inner"><div class="project-bullets">
+            <h3 data-i18n="projects.techAspects">Aspectos Técnicos Clave</h3>
+            <ul><li data-i18n="monitor.desc-captura">NI-DAQmx recoge el contador y la señal digital de pliego bueno. SeQeL calcula la velocidad instantánea en ventanas de 5 segundos.</li><li data-i18n="monitor.desc-encargos">SeQeL obtiene el encargo y el pliego de IBM i por ODBC. La ficha de máquina muestra operación, formato y previsto junto a la producción.</li><li data-i18n="monitor.desc-historico">PHP combina eventos y muestras de velocidad. El navegador superpone las lecturas en vivo donde hay cobertura y muestra ventanas de 1, 8 o 24 horas.</li></ul>
+          </div></div>
+        </div>
+      </article>
+      <nav class="project-page-nav" aria-label="Navegación entre proyectos" data-i18n-aria="monitor.catalogNav">
+        <a href="proyecto-reclamaciones.html" class="project-nav-link"><span><strong data-i18n="monitor.previous">Anterior</strong> · <span data-i18n="projects.p1Name">Reclamaciones</span></span></a>
+        <a href="proyectos.html" class="project-nav-link" data-i18n="projects.filterAll">Todos los proyectos</a>
+        <a href="proyecto-veeam-tape-monitor.html" class="project-nav-link"><span><strong data-i18n="monitor.next">Siguiente</strong> · Veeam Tape Monitor</span></a>
+      </nav>
+      <aside class="project-page-cta">
+        <div class="project-page-cta-text"><h4 data-i18n="monitor.ctaTitle">¿Necesitas un panel para tu operación?</h4><p data-i18n="monitor.ctaDesc">Monitorización industrial, integración con sistemas de planta y visualización de datos de producción.</p></div>
+        <div><a href="contactos.html" class="btn btn-primary" data-i18n="monitor.ctaContact">Contactar</a></div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Carlos Juárez &middot; Senior AI Full Stack Developer</p>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="monitor.home">Inicio</a>
+        <a href="proyectos.html" data-i18n="nav.projects">Proyectos</a>
+        <a href="contactos.html" data-i18n="monitor.contact">Contacto</a>
+        <a href="https://www.linkedin.com/in/carlosj-juarez/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/cjjb1" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" onclick="event.stopPropagation()">
+      <div class="lightbox-header">
+        <h4 id="lightbox-title" data-i18n="lightbox.defaultTitle">Infografía de Arquitectura Técnica</h4>
+        <div class="lightbox-controls">
+          <a id="lightbox-download" href="#" target="_blank" class="btn-lightbox-action" data-i18n-title="lightbox.openOriginal" title="Abrir original" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+            <span data-i18n="lightbox.openOriginal">Abrir original</span>
+          </a>
+          <button class="lightbox-close" onclick="closeLightbox()" data-i18n-aria="monitor.close" aria-label="Cerrar imagen">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script src="translations.js?v=20"></script>
+  <script src="monitor.js?v=1"></script>
+  <script src="script.js?v=6"></script>
+</body>
+</html>

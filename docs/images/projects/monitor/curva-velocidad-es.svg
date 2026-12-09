@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title description">
+  <title id="title">Curva de velocidad ilustrativa</title>
+  <desc id="description">Los datos de este gráfico son ilustrativos.</desc>
+  <rect width="960" height="420" rx="18" fill="#0c1a2a"/>
+  <g font-family="Inter, Segoe UI, sans-serif">
+    <text x="52" y="58" fill="#f3f8fc" font-size="29" font-weight="700">Curva de velocidad ilustrativa</text>
+    <text x="52" y="97" fill="#adc8df" font-size="15">× 1.000 imp/h</text>
+    <path d="M96 124H899M96 171H899M96 218H899M96 265H899M96 312H899" stroke="#28425a"/>
+    <rect x="363" y="124" width="88" height="188" fill="#ef97a0" opacity=".10"/>
+    <path d="M96 230H203V192H291V167H363V306H451V226H548V180H641V153H755V171H899" fill="none" stroke="#9bbcff" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M548 199l25-10 23 3 23-19 22-4 23-10 25 8 25-16 20 8 21-4 22 17 26-9 24-5 24 11 22-4 26 6" fill="none" stroke="#78e4b7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#9bbcff" stroke="#0c1a2a" stroke-width="2"><circle cx="203" cy="192" r="6"/><circle cx="291" cy="167" r="6"/><circle cx="451" cy="226" r="6"/><circle cx="641" cy="153" r="6"/></g>
+    <g fill="#adc8df" font-size="15"><text x="61" y="130">40</text><text x="61" y="177">30</text><text x="61" y="224">20</text><text x="61" y="271">10</text><text x="72" y="318">0</text><text x="96" y="338">08:00</text><text x="337" y="338">08:20</text><text x="590" y="338">08:40</text><text x="860" y="338">09:00</text></g>
+    <g font-size="16"><path d="M98 382h28" stroke="#9bbcff" stroke-width="4"/><text x="138" y="387" fill="#f3f8fc">Eventos y anclas</text><path d="M350 382h28" stroke="#78e4b7" stroke-width="4"/><text x="390" y="387" fill="#f3f8fc">Muestras en vivo</text><rect x="619" y="375" width="27" height="13" rx="3" fill="#ef97a0" opacity=".6"/><text x="659" y="387" fill="#f3f8fc">Parada</text></g>
+  </g>
+</svg>

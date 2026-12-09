@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="650" viewBox="0 0 1280 650" role="img" aria-labelledby="title">
+<title id="title">Diagrama general de flujo</title>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l7 4-7 4" fill="none" stroke="#90b5d3" stroke-width="1.7"/></marker></defs>
+<rect width="1280" height="650" rx="20" fill="#0c1a2a"/>
+<g font-family="Inter, Segoe UI, sans-serif">
+<text x="60" y="62" fill="#f3f8fc" font-size="33" font-weight="700">Diagrama general de flujo</text>
+<rect x="48" y="98" width="1184" height="245" rx="18" fill="#11253a" stroke="#355475" stroke-dasharray="6 6"/>
+<rect x="48" y="369" width="1184" height="227" rx="18" fill="#11253a" stroke="#355475" stroke-dasharray="6 6"/>
+<text x="73" y="133" fill="#a3c6ff" font-size="18" font-weight="700">Planta e IBM i</text>
+<text x="73" y="404" fill="#a3c6ff" font-size="18" font-weight="700">Persistencia y visualización</text>
+<path d="M362 217H509" fill="none" stroke="#90b5d3" stroke-width="2.3" marker-end="url(#arrow)"/><text x="431" y="200" fill="#b9d1e8" font-size="17" text-anchor="middle">Telemetría</text>
+<path d="M918 217H771" fill="none" stroke="#90b5d3" stroke-width="2.3" marker-end="url(#arrow)"/><text x="840" y="200" fill="#b9d1e8" font-size="17" text-anchor="middle">Planificación</text>
+<path d="M640 261V421H263V463" fill="none" stroke="#90b5d3" stroke-width="2.3" marker-end="url(#arrow)"/><text x="620" y="399" fill="#b9d1e8" font-size="17" text-anchor="middle">Escritura</text>
+<path d="M383 506H513" fill="none" stroke="#90b5d3" stroke-width="2.3" marker-end="url(#arrow)"/><text x="448" y="490" fill="#b9d1e8" font-size="17" text-anchor="middle">Lectura</text>
+<path d="M760 506H898" fill="none" stroke="#90b5d3" stroke-width="2.3" marker-end="url(#arrow)"/><text x="830" y="490" fill="#b9d1e8" font-size="17" text-anchor="middle">JSON · consulta</text>
+<g><rect x="113" y="173" width="248" height="88" rx="14" fill="#172f47" stroke="#7adce2"/><text x="237" y="212" fill="#f3f8fc" font-size="18" font-weight="700" text-anchor="middle">Señales físicas</text><text x="237" y="240" fill="#7adce2" font-size="15" text-anchor="middle">Contador + pliego bueno</text></g>
+<g><rect x="516" y="173" width="248" height="88" rx="14" fill="#172f47" stroke="#a4dfaf"/><text x="640" y="212" fill="#f3f8fc" font-size="18" font-weight="700" text-anchor="middle">Capturador SeQeL</text><text x="640" y="240" fill="#a4dfaf" font-size="15" text-anchor="middle">Rust · NI-DAQmx · ODBC</text></g>
+<g><rect x="920" y="173" width="248" height="88" rx="14" fill="#172f47" stroke="#ffcc82"/><text x="1044" y="212" fill="#f3f8fc" font-size="18" font-weight="700" text-anchor="middle">IBM i</text><text x="1044" y="240" fill="#ffcc82" font-size="15" text-anchor="middle">Trabajo · pliego · previsto</text></g>
+<g><rect x="142" y="464" width="240" height="88" rx="14" fill="#172f47" stroke="#ffcc82"/><text x="262" y="503" fill="#f3f8fc" font-size="18" font-weight="700" text-anchor="middle">MySQL</text><text x="262" y="531" fill="#ffcc82" font-size="15" text-anchor="middle">Estado · eventos · muestras</text></g>
+<g><rect x="520" y="464" width="240" height="88" rx="14" fill="#172f47" stroke="#a3c6ff"/><text x="640" y="503" fill="#f3f8fc" font-size="18" font-weight="700" text-anchor="middle">Monitor v4</text><text x="640" y="531" fill="#a3c6ff" font-size="15" text-anchor="middle">PHP · estado / historial</text></g>
+<g><rect x="905" y="464" width="240" height="88" rx="14" fill="#172f47" stroke="#7adce2"/><text x="1025" y="503" fill="#f3f8fc" font-size="18" font-weight="700" text-anchor="middle">Navegador</text><text x="1025" y="531" fill="#7adce2" font-size="15" text-anchor="middle">Canvas · sondeo cada 15 s</text></g>
+</g>
+</svg>

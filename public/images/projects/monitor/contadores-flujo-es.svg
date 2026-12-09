@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" role="img" aria-labelledby="title">
+<title id="title">Bruto, neto y previsto</title>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1l7 4-7 4" fill="none" stroke="#90b5d3" stroke-width="1.7"/></marker></defs>
+<rect width="960" height="250" rx="20" fill="#0c1a2a"/>
+<g font-family="Inter, Segoe UI, sans-serif">
+<text x="34" y="58" fill="#f3f8fc" font-size="28" font-weight="700">Bruto, neto y previsto</text>
+<path d="M226 137H262" fill="none" stroke="#90b5d3" stroke-width="2.3" marker-end="url(#arrow)"/>
+<path d="M461 137H497" fill="none" stroke="#90b5d3" stroke-width="2.3" marker-end="url(#arrow)"/>
+<path d="M696 137H732" fill="none" stroke="#90b5d3" stroke-width="2.3" marker-end="url(#arrow)"/>
+<g><rect x="30" y="103" width="195" height="68" rx="14" fill="#172f47" stroke="#7adce2"/><text x="127.5" y="143" fill="#f3f8fc" font-size="15" font-weight="700" text-anchor="middle">Pulsos de contador</text></g>
+<g><rect x="265" y="103" width="195" height="68" rx="14" fill="#172f47" stroke="#a4dfaf"/><text x="362.5" y="143" fill="#f3f8fc" font-size="15" font-weight="700" text-anchor="middle">Bruto y neto</text></g>
+<g><rect x="500" y="103" width="195" height="68" rx="14" fill="#172f47" stroke="#ffcc82"/><text x="597.5" y="143" fill="#f3f8fc" font-size="15" font-weight="700" text-anchor="middle">Cantidad prevista</text></g>
+<g><rect x="735" y="103" width="195" height="68" rx="14" fill="#172f47" stroke="#a3c6ff"/><text x="832.5" y="143" fill="#f3f8fc" font-size="15" font-weight="700" text-anchor="middle">Comparación en el panel</text></g>
+</g>
+</svg>

@@ -1,0 +1,10 @@
+flowchart TB
+  subgraph plant["Planta e IBM i"]
+    press["Señales físicas · Contador + pliego bueno"] -->|Telemetría| seql["Capturador SeQeL · Rust · NI-DAQmx · ODBC"]
+    ibm["IBM i · Trabajo · pliego · previsto"] -->|Planificación| seql
+  end
+  subgraph web["Persistencia y visualización"]
+    mysql[("MySQL · Estado · eventos · muestras")] -->|Lectura| php["Monitor v4 · PHP · estado / historial"]
+    php -->|JSON · consulta| browser["Navegador · Canvas · sondeo cada 15 s"]
+  end
+  seql -->|Escritura| mysql
