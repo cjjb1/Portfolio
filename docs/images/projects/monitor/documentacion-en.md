@@ -83,4 +83,4 @@
 
 - [Operations and deployment](./operacion-sketchnote.webp). The Windows collector is configured per plant. The PHP viewer on IIS reads MySQL and can reconstruct history from events if samples are unavailable.
 
-The sheets and dashboard preview use illustrative data.
+The sheets and speed chart use illustrative data.

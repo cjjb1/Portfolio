@@ -97,7 +97,14 @@
           <h1 class="project-name"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 12h-4l-3 9-6-18-3 9H2"/></svg> Monitor</h1>
           <p class="project-pitch" data-i18n-html="monitor.pitch">Plataforma web de <strong>monitorización de rotativas</strong> que muestra el estado de los trabajos, tiempos de operación y parada, impresiones brutas y netas y velocidad. Integra la captura industrial en <strong>Rust</strong> con <strong>IBM i, MySQL y un visor PHP</strong>.</p>
           <div class="project-previews-grid">
-            <a class="project-preview-card" href="images/projects/monitor/panel-es.svg" data-monitor-zoom="monitor.preview" data-monitor-file="panel.svg"><div class="preview-thumb-wrap"><img src="images/projects/monitor/panel-es.svg" alt="" data-monitor-file="panel.svg"></div><div class="preview-card-info"><h3 class="preview-card-title" data-i18n="monitor.preview">Panel operativo</h3><p class="preview-card-desc" data-i18n="monitor.previewDesc">Vista ilustrativa con datos de ejemplo. Resume operación, tirada, velocidades y estado por rotativa.</p><span class="preview-card-link" data-i18n="monitor.expand">Ampliar lámina</span></div></a>
+            <a class="project-preview-card" href="images/projects/monitor/panel-operativo.png" data-monitor-zoom="monitor.preview">
+              <div class="preview-thumb-wrap"><img src="images/projects/monitor/panel-operativo.png" alt="" width="1657" height="895"></div>
+              <div class="preview-card-info">
+                <h3 class="preview-card-title" data-i18n="monitor.preview">Panel operativo</h3>
+                <p class="preview-card-desc" data-i18n="monitor.previewDesc">Captura del monitor clásico con la operación, la velocidad, los contadores y el estado de cada rotativa.</p>
+                <span class="preview-card-link" data-i18n="monitor.previewExpand">Ampliar captura</span>
+              </div>
+            </a>
             <a class="project-preview-card" href="images/projects/monitor/arquitectura-sketchnote.webp" data-monitor-zoom="monitor.arch"><div class="preview-thumb-wrap"><img src="images/projects/monitor/arquitectura-sketchnote.webp" alt=""></div><div class="preview-card-info"><h3 class="preview-card-title" data-i18n="monitor.arch">Arquitectura técnica</h3><p class="preview-card-desc" data-i18n="monitor.archDesc">De las señales de máquina al panel web.</p><span class="preview-card-link" data-i18n="monitor.expand">Ampliar lámina</span></div></a>
             <a class="project-preview-card" href="images/projects/monitor/flujo-general-es.svg" data-monitor-zoom="monitor.flowTitle" data-monitor-file="flujo-general.svg"><div class="preview-thumb-wrap"><img src="images/projects/monitor/flujo-general-es.svg" alt="" data-monitor-file="flujo-general.svg"></div><div class="preview-card-info"><h3 class="preview-card-title" data-i18n="monitor.flowTitle">Diagrama general de flujo</h3><p class="preview-card-desc" data-i18n="monitor.flowDesc">Recorrido de la telemetría y del contexto de producción, desde la planta hasta el navegador.</p><span class="preview-card-link" data-i18n="monitor.flowExpand">Ampliar diagrama</span></div></a>
           </div>
@@ -239,7 +246,7 @@
                 </details>
               </article>
             </div>
-            <p class="rec-source" data-i18n="monitor.source">Las láminas y la vista del panel usan datos ilustrativos.</p>
+            <p class="rec-source" data-i18n="monitor.source">Las láminas y el gráfico de velocidad usan datos ilustrativos.</p>
           </section>
 
           <div class="project-kpis">
@@ -372,7 +379,7 @@
   </div>
 
   <script src="translations.js?v=20"></script>
-  <script src="monitor.js?v=1"></script>
+  <script src="monitor.js?v=2"></script>
   <script src="script.js?v=6"></script>
 </body>
 </html>

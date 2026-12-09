@@ -83,4 +83,4 @@
 
 - [Operación y despliegue](./operacion-sketchnote.webp). El capturador Windows se configura por planta. El visor PHP sobre IIS consulta MySQL en modo de solo lectura y puede reconstruir el histórico con eventos si faltan muestras.
 
-Las láminas y la vista del panel usan datos ilustrativos.
+Las láminas y el gráfico de velocidad usan datos ilustrativos.
