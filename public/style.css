@@ -3717,8 +3717,13 @@ img.render-symbol {
   transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-.carousel-logo.render-wordmark {
+.carousel-logo.render-wordmark,
+.carousel-logo.spring-boot-carousel-logo {
   width: 96px;
+}
+
+.carousel-logo.rust-carousel-logo {
+  filter: invert(1);
 }
 
 .carousel-logo[src$="zapier-wordmark.png"] {
@@ -3770,7 +3775,8 @@ img.render-symbol {
   .carousel-name {
     font-size: 0.78rem;
   }
-  .carousel-logo.render-wordmark {
+  .carousel-logo.render-wordmark,
+  .carousel-logo.spring-boot-carousel-logo {
     width: 76px;
   }
   .carousel-logo[src$="zapier-wordmark.png"] {
@@ -3809,6 +3815,10 @@ img.render-symbol {
 
 [data-theme="light"] .carousel-logo {
   filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.1));
+}
+
+[data-theme="light"] .carousel-logo.rust-carousel-logo {
+  filter: none;
 }
 
 [data-theme="light"] .carousel-name {
