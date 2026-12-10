@@ -112,28 +112,28 @@ function setLanguage(lang) {
   const cvPreviewWrapper = document.getElementById('cv-preview-wrapper');
 
   if (lang === 'en') {
-    if (heroCvBtn) heroCvBtn.setAttribute('href', 'docs/Carlos_Juarez_en.pdf?v=7eff3adc');
-    if (cvPdfBtn) cvPdfBtn.setAttribute('href', 'docs/Carlos_Juarez_en.pdf?v=7eff3adc');
-    if (cvEnBtn) cvEnBtn.setAttribute('href', 'docs/Carlos_Juarez_CV.pdf?v=943dfea5');
+    if (heroCvBtn) heroCvBtn.setAttribute('href', 'docs/Carlos_Juarez_en.pdf?v=6915bb5e');
+    if (cvPdfBtn) cvPdfBtn.setAttribute('href', 'docs/Carlos_Juarez_en.pdf?v=6915bb5e');
+    if (cvEnBtn) cvEnBtn.setAttribute('href', 'docs/Carlos_Juarez_CV.pdf?v=0d23034e');
     if (cvDocxBtn) cvDocxBtn.setAttribute('href', 'docs/Carlos_Juarez_en.docx');
     if (cvPreviewImg) {
-      cvPreviewImg.setAttribute('src', 'images/cv-preview-en.png?v=7eff3adc');
+      cvPreviewImg.setAttribute('src', 'images/cv-preview-en.png?v=6915bb5e');
       cvPreviewImg.setAttribute('alt', 'Curriculum Vitae Carlos Juárez (English)');
     }
     if (cvPreviewWrapper) {
-      cvPreviewWrapper.setAttribute('onclick', "openLightbox('images/cv-preview-en.png?v=7eff3adc', 'Professional Curriculum Vitae - Carlos Juárez')");
+      cvPreviewWrapper.setAttribute('onclick', "openLightbox('images/cv-preview-en.png?v=6915bb5e', 'Professional Curriculum Vitae - Carlos Juárez')");
     }
   } else {
-    if (heroCvBtn) heroCvBtn.setAttribute('href', 'docs/Carlos_Juarez_CV.pdf?v=943dfea5');
-    if (cvPdfBtn) cvPdfBtn.setAttribute('href', 'docs/Carlos_Juarez_CV.pdf?v=943dfea5');
-    if (cvEnBtn) cvEnBtn.setAttribute('href', 'docs/Carlos_Juarez_en.pdf?v=7eff3adc');
+    if (heroCvBtn) heroCvBtn.setAttribute('href', 'docs/Carlos_Juarez_CV.pdf?v=0d23034e');
+    if (cvPdfBtn) cvPdfBtn.setAttribute('href', 'docs/Carlos_Juarez_CV.pdf?v=0d23034e');
+    if (cvEnBtn) cvEnBtn.setAttribute('href', 'docs/Carlos_Juarez_en.pdf?v=6915bb5e');
     if (cvDocxBtn) cvDocxBtn.setAttribute('href', 'docs/Carlos_Juarez.docx');
     if (cvPreviewImg) {
-      cvPreviewImg.setAttribute('src', 'images/cv-preview.png?v=943dfea5');
+      cvPreviewImg.setAttribute('src', 'images/cv-preview.png?v=0d23034e');
       cvPreviewImg.setAttribute('alt', 'Curriculum Vitae Carlos Juárez (Español)');
     }
     if (cvPreviewWrapper) {
-      cvPreviewWrapper.setAttribute('onclick', "openLightbox('images/cv-preview.png?v=943dfea5', 'Curriculum Vitae Profesional - Carlos Juárez')");
+      cvPreviewWrapper.setAttribute('onclick', "openLightbox('images/cv-preview.png?v=0d23034e', 'Curriculum Vitae Profesional - Carlos Juárez')");
     }
   }
 
