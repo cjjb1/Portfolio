@@ -1,0 +1,6 @@
+flowchart TD
+ A[Cambio guardado] --> B[Evento WebSocket]
+ B --> C[Filtrar por sesión y asignación]
+ C --> D[Actualizar listado visible]
+ E[Reconexión] --> D
+ F[Refresco periódico] --> D

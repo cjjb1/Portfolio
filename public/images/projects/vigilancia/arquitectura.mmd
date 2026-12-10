@@ -1,0 +1,7 @@
+flowchart LR
+ A[Navegador] <-->|HTML y API REST| B[Java 21 · Spring Boot]
+ B <-->|WebSocket| A
+ B <-->|JDBC| C[(H2 local)]
+ B -->|HTTPS local| D[Conector DIGITEK]
+ D --> E[(SQL Server)]
+ B --> F[SMTP opcional]

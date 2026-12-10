@@ -4,12 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Vigilancia-app · Puesto de Control & Accesos | Carlos Juárez</title>
-  <meta name="description" content="Vigilancia-app · Puesto de Control & Accesos - Arquitectura técnica, diagramas y detalles de implementación en producción por Carlos Juárez.">
+  <meta name="description" content="Vigilancia-app · Puesto de Control & Accesos - Aplicación interna de control de accesos en Java 21 y Spring Boot. Arquitectura, diagramas y documentación técnica.">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css?v=13">
+  <link rel="stylesheet" href="reclamaciones.css?v=1">
+  <style>
+    #project-vigilancia .rec-diagram img { max-height: 34rem; object-fit: contain; }
+    #project-vigilancia .vigilancia-flow img { max-height: 42rem; object-fit: contain; }
+  </style>
   <script>
     (function() {
       const savedTheme = localStorage.getItem('portfolio-theme');
@@ -21,7 +26,7 @@
     })();
   </script>
 </head>
-<body class="project-page-body">
+<body class="project-page-body" data-page="vigilancia">
 
   <!-- Header / Barra de Navegación -->
   <header class="header">
@@ -92,237 +97,405 @@
   <main class="project-page-main">
     <div class="container">
       
-      <!-- Ficha de Proyecto Completa -->
-                <article class="project-item" data-category="web">
-            <div class="project-info">
-              <div class="project-top">
-                <span class="badge-cat" data-i18n="projects.p5Cat">Seguridad Física &middot; Control de Accesos &middot; PRL</span>
-                <span class="status-indicator" data-i18n="projects.statusProd">● En Producción</span>
-                <span class="project-participation" data-i18n="projects.participationEndToEnd">end-to-end</span>
-              </div>
-              <h3 class="project-name" data-i18n="projects.p5Name">Vigilancia-app &middot; Puesto de Control & Accesos</h3>
-              <p class="project-pitch" data-i18n="projects.p5Pitch">
-                Plataforma web unificada de seguridad física, recepción y control de tráfico de vehículos pesados, erradicando una aplicación obsoleta en Visual Basic 6 (Vigilancia_V2) y cuadernos de registro físicos.
-              </p>
+      <article class="project-item" data-category="end-to-end" id="project-vigilancia">
+        <div class="project-info">
+          <div class="project-top">
+            <span class="badge-cat" data-i18n="projects.p5Cat">Seguridad Física · Control de Accesos · PRL</span>
+            <span class="status-indicator" data-i18n="vigilancia.status">Aplicación interna</span>
+            <span class="project-participation" data-i18n="projects.participationEndToEnd">end-to-end</span>
+          </div>
+          <h3 class="project-name" data-i18n="projects.p5Name">Vigilancia-app · Puesto de Control &amp; Accesos</h3>
+          <p class="project-pitch" data-i18n-html="vigilancia.pitch">Aplicación web de <strong>control de accesos y recepción</strong> para registrar visitas, taxis, llamadas y tarjetas. <strong>Java 21 y Spring Boot</strong> sirven la interfaz y la API desde un JAR local en Windows, con persistencia en <strong>H2</strong> e integración con <strong>DIGITEK</strong>.</p>
 
-              <!-- Miniaturas Interfaz en Vivo & Lámina Arquitectura -->
-              <div class="project-previews-grid">
-                <div class="project-preview-card" onclick="openLightbox('images/projects/vigilancia-ui.png', 'Vigilancia-app: Interfaz de Control de Accesos en Producción')">
-                  <div class="preview-thumb-wrap">
-                    <img src="images/projects/vigilancia-ui.png" alt="Interfaz Vigilancia-app" loading="lazy" />
-                    <div class="preview-thumb-overlay">
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-                    </div>
-                  </div>
-                  <div class="preview-card-info">
-                    <div class="preview-card-tag">
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
-                      <span data-i18n="projects.uiBadge">Captura de Producción</span>
-                    </div>
-                    <h4 class="preview-card-title" data-i18n="projects.uiTitle">Interfaz Operativa del Sistema</h4>
-                    <p class="preview-card-desc" data-i18n="projects.uiDesc">Vista real de la aplicación en producción con datos operativos.</p>
-                    <span class="preview-card-link">
-                      <span data-i18n="projects.uiExpand">Ampliar interfaz</span>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-                    </span>
-                  </div>
-                </div>
-
-                <div class="project-preview-card" onclick="openLightbox('images/projects/vigilancia.jpg', 'Vigilancia-app: Esquema de Arquitectura Técnica & Control de Accesos')">
-                  <div class="preview-thumb-wrap is-portrait">
-                    <img src="images/projects/vigilancia.jpg" alt="Lámina de Arquitectura Vigilancia-app" loading="lazy" />
-                    <div class="preview-thumb-overlay">
-                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
-                    </div>
-                  </div>
-                  <div class="preview-card-info">
-                    <div class="preview-card-tag">
-                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
-                      <span data-i18n="projects.archBadge">Lámina de Arquitectura Técnica</span>
-                    </div>
-                    <h4 class="preview-card-title" data-i18n="projects.archTitle">Esquema Técnico & Integración</h4>
-                    <p class="preview-card-desc" data-i18n="projects.archDesc">Flujos de datos, modelos DB2, lógica de negocio y componentes.</p>
-                    <span class="preview-card-link">
-                      <span data-i18n="projects.archExpand">Ampliar esquema técnico</span>
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                    </span>
-                  </div>
-                </div>
-              </div>
-              
-              <div class="project-kpis">
-                <div class="kpi-box">
-                  <span class="kpi-num" data-i18n="projects.p5Kpi1Num">30–50 /día</span>
-                  <span class="kpi-lbl" data-i18n="projects.p5Kpi1Lbl">Camiones pesados registrados</span>
-                </div>
-                <div class="kpi-box">
-                  <span class="kpi-num" data-i18n="projects.p5Kpi2Num">100% Digital</span>
-                  <span class="kpi-lbl" data-i18n="projects.p5Kpi2Lbl">Control de presencia para evacuación PRL</span>
-                </div>
-                <div class="kpi-box">
-                  <span class="kpi-num" data-i18n="projects.p5Kpi3Num">SSO NTLM</span>
-                  <span class="kpi-lbl" data-i18n="projects.p5Kpi3Lbl">Login automático sin contraseñas</span>
-                </div>
-              </div>
-
-              <!-- Ficha Técnica Directa (Desplegada) -->
-              <div class="project-tech-specs">
-                <!-- 1. Pipeline Operativo / Ciclo de Vida -->
-                <div class="drawer-section">
-                  <div class="drawer-sec-header">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
-                    <h5 data-i18n="projects.pipelineTitle">Pipeline Operativo & Ciclo de Vida</h5>
-                  </div>
-                  <div class="pipeline-track">
-                    <div class="pipeline-step">
-                      <span class="pipeline-step-badge">1</span>
-                      <span class="pipeline-step-title" data-i18n="projects.p5Pipe1"></span>
-                      <span class="pipeline-step-desc" data-i18n="projects.p5Pipe1Sub"></span>
-                    </div>
-                    <div class="pipeline-step">
-                      <span class="pipeline-step-badge">2</span>
-                      <span class="pipeline-step-title" data-i18n="projects.p5Pipe2"></span>
-                      <span class="pipeline-step-desc" data-i18n="projects.p5Pipe2Sub"></span>
-                    </div>
-                    <div class="pipeline-step">
-                      <span class="pipeline-step-badge">3</span>
-                      <span class="pipeline-step-title" data-i18n="projects.p5Pipe3"></span>
-                      <span class="pipeline-step-desc" data-i18n="projects.p5Pipe3Sub"></span>
-                    </div>
-                    <div class="pipeline-step">
-                      <span class="pipeline-step-badge">4</span>
-                      <span class="pipeline-step-title" data-i18n="projects.p5Pipe4"></span>
-                      <span class="pipeline-step-desc" data-i18n="projects.p5Pipe4Sub"></span>
-                    </div>
-                    <div class="pipeline-step">
-                      <span class="pipeline-step-badge">5</span>
-                      <span class="pipeline-step-title" data-i18n="projects.p5Pipe5"></span>
-                      <span class="pipeline-step-desc" data-i18n="projects.p5Pipe5Sub"></span>
-                    </div>
-                    <div class="pipeline-step">
-                      <span class="pipeline-step-badge">6</span>
-                      <span class="pipeline-step-title" data-i18n="projects.p5Pipe6"></span>
-                      <span class="pipeline-step-desc" data-i18n="projects.p5Pipe6Sub"></span>
-                    </div>
-                    <div class="pipeline-step">
-                      <span class="pipeline-step-badge">7</span>
-                      <span class="pipeline-step-title" data-i18n="projects.p5Pipe7"></span>
-                      <span class="pipeline-step-desc" data-i18n="projects.p5Pipe7Sub"></span>
-                    </div>
-                    <div class="pipeline-step">
-                      <span class="pipeline-step-badge">8</span>
-                      <span class="pipeline-step-title" data-i18n="projects.p5Pipe8"></span>
-                      <span class="pipeline-step-desc" data-i18n="projects.p5Pipe8Sub"></span>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- 2. Módulos Funcionales Nucleares -->
-                <div class="drawer-section">
-                  <div class="drawer-sec-header">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
-                    <h5 data-i18n="projects.modulesTitle">Módulos Funcionales Nucleares</h5>
-                  </div>
-                  <div class="drawer-modules-grid">
-                    <div class="drawer-module-card">
-                      <div class="module-card-top">
-                        <span class="module-dot"></span>
-                        <span class="module-title" data-i18n="projects.p5Mod1Title"></span>
-                      </div>
-                      <p class="module-desc" data-i18n="projects.p5Mod1Desc"></p>
-                    </div>
-                    <div class="drawer-module-card">
-                      <div class="module-card-top">
-                        <span class="module-dot"></span>
-                        <span class="module-title" data-i18n="projects.p5Mod2Title"></span>
-                      </div>
-                      <p class="module-desc" data-i18n="projects.p5Mod2Desc"></p>
-                    </div>
-                    <div class="drawer-module-card">
-                      <div class="module-card-top">
-                        <span class="module-dot"></span>
-                        <span class="module-title" data-i18n="projects.p5Mod3Title"></span>
-                      </div>
-                      <p class="module-desc" data-i18n="projects.p5Mod3Desc"></p>
-                    </div>
-                    <div class="drawer-module-card">
-                      <div class="module-card-top">
-                        <span class="module-dot"></span>
-                        <span class="module-title" data-i18n="projects.p5Mod4Title"></span>
-                      </div>
-                      <p class="module-desc" data-i18n="projects.p5Mod4Desc"></p>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- 3. Arquitectura de Datos & Protocolos -->
-                <div class="drawer-section">
-                  <div class="drawer-sec-header">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
-                    <h5 data-i18n="projects.dataArchTitle">Arquitectura de Datos, Protocolos & Integración</h5>
-                  </div>
-                  <div class="drawer-data-grid">
-                    <div class="data-spec-card" data-i18n-html="projects.p5DataMainframe"></div>
-                    <div class="data-spec-card" data-i18n-html="projects.p5DataLocal"></div>
-                    <div class="data-spec-card" data-i18n-html="projects.p5DataProtocols"></div>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Iconos de Aplicaciones (Horizontal, después de Arquitectura de Datos) -->
-              <div class="tech-tags">
-                <span class="tech-badge"><img src="images/logos/nodejs.svg" alt="Node.js" class="tech-icon" /><span>Node.js</span></span>
-                <span class="tech-badge"><img src="images/logos/express.svg" alt="Express" class="tech-icon" /><span>Express</span></span>
-                <span class="tech-badge"><img src="images/logos/mysql.svg" alt="MySQL" class="tech-icon" /><span>MySQL</span></span>
-                <span class="tech-badge"><img src="images/logos/sqlserver.svg" alt="MSSQL" class="tech-icon" /><span>MSSQL (DIGITEK)</span></span>
-                <span class="tech-badge"><img src="images/logos/microsoft.svg" alt="Active Directory" class="tech-icon" /><span>Active Directory SSO</span></span>
-                <span class="tech-badge"><img src="images/logos/paperless.svg" alt="Windows Service" class="tech-icon" /><span>Windows Service</span></span>
-              </div>
-            
-              <!-- Botón Desplegable de los Aspectos Técnicos -->
-              <div class="project-drawer-action">
-                <button type="button" class="btn-drawer-toggle" onclick="toggleTechDrawer('drawer-vigilancia', this)" aria-expanded="false">
-                  <span class="btn-drawer-left">
-                    <span class="btn-drawer-icon">
-                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                    </span>
-                    <span class="btn-drawer-text" data-i18n="projects.drawerExpand">Desplegar Aspectos Técnicos Clave</span>
-                  </span>
-                  <svg class="btn-drawer-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"></polyline></svg>
-                </button>
+          <div class="project-previews-grid">
+            <div class="project-preview-card">
+              <a class="preview-thumb-wrap" href="images/projects/vigilancia-ui.png" data-vigilancia-lightbox="vigilancia.screenshotTitle" aria-label="Puesto de control · Visitas" data-i18n-aria="vigilancia.screenshotTitle">
+                <img src="images/projects/vigilancia-ui.png" alt="" loading="lazy" decoding="async">
+                <span class="preview-thumb-overlay" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6m-3-3h6"/></svg></span>
+              </a>
+              <div class="preview-card-info">
+                <div class="preview-card-tag" data-i18n="vigilancia.screenshotTag">Captura de la aplicación</div>
+                <h4 class="preview-card-title" data-i18n="vigilancia.screenshotTitle">Puesto de control · Visitas</h4>
+                <p class="preview-card-desc" data-i18n="vigilancia.screenshotDesc">Listado operativo del JAR de Vigilancia con registros de demostración.</p>
+                <a class="preview-card-link" href="images/projects/vigilancia-ui.png" data-vigilancia-lightbox="vigilancia.screenshotTitle">
+                  <span data-i18n="projects.uiExpand">Ampliar interfaz</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
               </div>
             </div>
-
-            <!-- Cajón Desplegable con los Aspectos Técnicos Clave -->
-            <div class="project-tech-drawer" id="drawer-vigilancia">
-              <div class="drawer-inner">
-                <div class="project-bullets" style="margin-bottom: 0;">
-                  <h4 data-i18n="projects.techAspects">Aspectos Técnicos Clave:</h4>
-                <ul>
-                  <li data-i18n-html="projects.p5Bullet1"><strong>Sustitución de cliente VB6 obsoleto:</strong> Migración a aplicación web ejecutada como servicio Windows resiliente, accesible desde cualquier navegador sin instalación.</li>
-                  <li data-i18n-html="projects.p5Bullet2"><strong>Control en tiempo real de presencia (Dentro/Fuera):</strong> Monitorización instantánea de contratistas y visitantes para cumplimiento estricto de planes de emergencia y evacuación.</li>
-                  <li data-i18n-html="projects.p5Bullet3"><strong>Avisos automáticos a anfitriones:</strong> Notificación instantánea vía correo/SMS al anfitrión en el momento exacto en que su visita se acredita en portería.</li>
-                  <li data-i18n-html="projects.p5Bullet4"><strong>Integración con DIGITEK (MSSQL):</strong> Consulta directa a los cuadrantes laborales de personal de planta y visualización inmediata de la foto corporativa.</li>
-                  <li data-i18n-html="projects.p5Bullet5"><strong>Gestión de centralita, taxis y calidad del dato:</strong> Imputación de costes de transporte por departamento y herramientas de saneamiento y fusión masiva de empresas duplicadas.</li>
-                </ul>
-                </div>
+            <div class="project-preview-card">
+              <a class="preview-thumb-wrap" href="images/projects/vigilancia/arquitectura.webp" data-vigilancia-lightbox="vigilancia.title-arquitectura" aria-label="Arquitectura de la aplicación">
+                <img src="images/projects/vigilancia/arquitectura.webp" alt="Arquitectura de la aplicación" loading="lazy" decoding="async">
+                <span class="preview-thumb-overlay" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6m-3-3h6"/></svg></span>
+              </a>
+              <div class="preview-card-info">
+                <div class="preview-card-tag" data-i18n="vigilancia.architectureTag">Lámina de arquitectura</div>
+                <h4 class="preview-card-title" data-i18n="vigilancia.title-arquitectura">Arquitectura de la aplicación</h4>
+                <p class="preview-card-desc" data-i18n="vigilancia.desc-arquitectura">El JAR reúne la interfaz JavaScript, la API REST y WebSocket. H2 conserva los datos operativos del puesto.</p>
+                <a class="preview-card-link" href="images/projects/vigilancia/arquitectura.webp" data-vigilancia-lightbox="vigilancia.title-arquitectura">
+                  <span data-i18n="vigilancia.expand">Ampliar</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
               </div>
             </div>
-          </article>
+            <div class="project-preview-card">
+              <a class="preview-thumb-wrap" href="images/projects/vigilancia/flujo-general.svg" data-vigilancia-lightbox="vigilancia.flowTitle" aria-label="Diagrama general de flujo">
+                <img src="images/projects/vigilancia/flujo-general.svg" alt="Diagrama general de flujo" loading="lazy" decoding="async">
+                <span class="preview-thumb-overlay" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35M11 8v6m-3-3h6"/></svg></span>
+              </a>
+              <div class="preview-card-info">
+                <div class="preview-card-tag" data-i18n="vigilancia.flowTag">Diagrama de flujo y orquestación</div>
+                <h4 class="preview-card-title" data-i18n="vigilancia.flowTitle">Diagrama general de flujo</h4>
+                <p class="preview-card-desc" data-i18n="vigilancia.flowDesc">Desde la identificación del operador hasta la entrada y salida de la visita, con las integraciones que acompañan al registro.</p>
+                <a class="preview-card-link" href="images/projects/vigilancia/flujo-general.svg" data-vigilancia-lightbox="vigilancia.flowTitle">
+                  <span data-i18n="vigilancia.showDiagram">Ampliar</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
 
-      <!-- Navegación entre proyectos -->
+          <section class="rec-gallery" aria-labelledby="vigilancia-gallery-title">
+            <div class="rec-intro">
+              <span class="doc-section-tag" data-i18n="vigilancia.galleryTag">Colección visual · 8 láminas</span>
+              <h2 id="vigilancia-gallery-title" data-i18n="vigilancia.galleryTitle">Vigilancia, de un vistazo</h2>
+              <p data-i18n="vigilancia.galleryIntro">Explora el recorrido de una visita, la operativa del puesto y las integraciones con Windows, DIGITEK y correo. Puedes ampliar cada lámina y desplegar su diagrama.</p>
+            </div>
+            <nav class="rec-index" aria-label="Índice de láminas" data-i18n-aria="vigilancia.index">
+              <a href="#lamina-arquitectura"><span>01</span><span data-i18n="vigilancia.title-arquitectura">Arquitectura de la aplicación</span></a>
+              <a href="#lamina-visitas"><span>02</span><span data-i18n="vigilancia.title-visitas">Ciclo de una visita</span></a>
+              <a href="#lamina-operativa"><span>03</span><span data-i18n="vigilancia.title-operativa">Operativa del puesto</span></a>
+              <a href="#lamina-digitek"><span>04</span><span data-i18n="vigilancia.title-digitek">Tarjetas y DIGITEK</span></a>
+              <a href="#lamina-acceso"><span>05</span><span data-i18n="vigilancia.title-acceso">Identidad y permisos</span></a>
+              <a href="#lamina-catalogos"><span>06</span><span data-i18n="vigilancia.title-catalogos">Usuarios y catálogos</span></a>
+              <a href="#lamina-correo"><span>07</span><span data-i18n="vigilancia.title-correo">Avisos y baja de correo</span></a>
+              <a href="#lamina-sincronizacion"><span>08</span><span data-i18n="vigilancia.title-sincronizacion">Actualización en tiempo real</span></a>
+            </nav>
+            <div class="rec-grid">
+              <article class="rec-card" id="lamina-arquitectura">
+                <div class="rec-card-heading"><span class="rec-number" aria-hidden="true">01</span><h3 data-i18n="vigilancia.title-arquitectura">Arquitectura de la aplicación</h3></div>
+                <a class="rec-image" href="images/projects/vigilancia/arquitectura.webp" data-vigilancia-lightbox="vigilancia.title-arquitectura" aria-label="Arquitectura de la aplicación">
+                  <img src="images/projects/vigilancia/arquitectura.webp" width="1672" height="941" alt="" loading="lazy" decoding="async">
+                  <span data-i18n="vigilancia.expand">Ampliar lámina</span>
+                </a>
+                <p data-i18n="vigilancia.desc-arquitectura">El JAR reúne la interfaz JavaScript, la API REST y WebSocket. H2 conserva los datos operativos del puesto.</p>
+                <details>
+                  <summary data-i18n="vigilancia.showDiagram">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/vigilancia/arquitectura.svg" target="_blank" rel="noopener">
+                    <img src="images/projects/vigilancia/arquitectura.svg" alt="Arquitectura de la aplicación" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/vigilancia/arquitectura.mmd" download data-i18n="vigilancia.downloadDiagram">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-visitas">
+                <div class="rec-card-heading"><span class="rec-number" aria-hidden="true">02</span><h3 data-i18n="vigilancia.title-visitas">Ciclo de una visita</h3></div>
+                <a class="rec-image" href="images/projects/vigilancia/visitas.webp" data-vigilancia-lightbox="vigilancia.title-visitas" aria-label="Ciclo de una visita">
+                  <img src="images/projects/vigilancia/visitas.webp" width="1672" height="941" alt="" loading="lazy" decoding="async">
+                  <span data-i18n="vigilancia.expand">Ampliar lámina</span>
+                </a>
+                <p data-i18n="vigilancia.desc-visitas">Valida el alta, revisa duplicados y registra llegada, entrada y salida como marcas separadas.</p>
+                <details>
+                  <summary data-i18n="vigilancia.showDiagram">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/vigilancia/visitas.svg" target="_blank" rel="noopener">
+                    <img src="images/projects/vigilancia/visitas.svg" alt="Ciclo de una visita" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/vigilancia/visitas.mmd" download data-i18n="vigilancia.downloadDiagram">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-operativa">
+                <div class="rec-card-heading"><span class="rec-number" aria-hidden="true">03</span><h3 data-i18n="vigilancia.title-operativa">Operativa del puesto</h3></div>
+                <a class="rec-image" href="images/projects/vigilancia/operativa.webp" data-vigilancia-lightbox="vigilancia.title-operativa" aria-label="Operativa del puesto">
+                  <img src="images/projects/vigilancia/operativa.webp" width="1672" height="941" alt="" loading="lazy" decoding="async">
+                  <span data-i18n="vigilancia.expand">Ampliar lámina</span>
+                </a>
+                <p data-i18n="vigilancia.desc-operativa">Tres recorridos cotidianos para gestionar visitas, taxis y llamadas desde el mismo puesto.</p>
+                <details>
+                  <summary data-i18n="vigilancia.showDiagram">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/vigilancia/operativa.svg" target="_blank" rel="noopener">
+                    <img src="images/projects/vigilancia/operativa.svg" alt="Operativa del puesto" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/vigilancia/operativa.mmd" download data-i18n="vigilancia.downloadDiagram">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-digitek">
+                <div class="rec-card-heading"><span class="rec-number" aria-hidden="true">04</span><h3 data-i18n="vigilancia.title-digitek">Tarjetas y DIGITEK</h3></div>
+                <a class="rec-image" href="images/projects/vigilancia/digitek.webp" data-vigilancia-lightbox="vigilancia.title-digitek" aria-label="Tarjetas y DIGITEK">
+                  <img src="images/projects/vigilancia/digitek.webp" width="1672" height="941" alt="" loading="lazy" decoding="async">
+                  <span data-i18n="vigilancia.expand">Ampliar lámina</span>
+                </a>
+                <p data-i18n="vigilancia.desc-digitek">El conector Java aísla la consulta a SQL Server de DIGITEK. Las fotos tienen una imagen de reserva.</p>
+                <details>
+                  <summary data-i18n="vigilancia.showDiagram">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/vigilancia/digitek.svg" target="_blank" rel="noopener">
+                    <img src="images/projects/vigilancia/digitek.svg" alt="Tarjetas y DIGITEK" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/vigilancia/digitek.mmd" download data-i18n="vigilancia.downloadDiagram">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-acceso">
+                <div class="rec-card-heading"><span class="rec-number" aria-hidden="true">05</span><h3 data-i18n="vigilancia.title-acceso">Identidad y permisos</h3></div>
+                <a class="rec-image" href="images/projects/vigilancia/acceso.webp" data-vigilancia-lightbox="vigilancia.title-acceso" aria-label="Identidad y permisos">
+                  <img src="images/projects/vigilancia/acceso.webp" width="1672" height="941" alt="" loading="lazy" decoding="async">
+                  <span data-i18n="vigilancia.expand">Ampliar lámina</span>
+                </a>
+                <p data-i18n="vigilancia.desc-acceso">La sesión puede iniciarse con Windows o cuenta local. El perfil en H2 determina las acciones y el alcance de las visitas.</p>
+                <details>
+                  <summary data-i18n="vigilancia.showDiagram">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/vigilancia/acceso.svg" target="_blank" rel="noopener">
+                    <img src="images/projects/vigilancia/acceso.svg" alt="Identidad y permisos" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/vigilancia/acceso.mmd" download data-i18n="vigilancia.downloadDiagram">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-catalogos">
+                <div class="rec-card-heading"><span class="rec-number" aria-hidden="true">06</span><h3 data-i18n="vigilancia.title-catalogos">Usuarios y catálogos</h3></div>
+                <a class="rec-image" href="images/projects/vigilancia/catalogos.webp" data-vigilancia-lightbox="vigilancia.title-catalogos" aria-label="Usuarios y catálogos">
+                  <img src="images/projects/vigilancia/catalogos.webp" width="1672" height="941" alt="" loading="lazy" decoding="async">
+                  <span data-i18n="vigilancia.expand">Ampliar lámina</span>
+                </a>
+                <p data-i18n="vigilancia.desc-catalogos">Usuarios, destinos y autorizados mantienen las referencias y el alcance de consulta del puesto.</p>
+                <details>
+                  <summary data-i18n="vigilancia.showDiagram">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/vigilancia/catalogos.svg" target="_blank" rel="noopener">
+                    <img src="images/projects/vigilancia/catalogos.svg" alt="Usuarios y catálogos" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/vigilancia/catalogos.mmd" download data-i18n="vigilancia.downloadDiagram">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-correo">
+                <div class="rec-card-heading"><span class="rec-number" aria-hidden="true">07</span><h3 data-i18n="vigilancia.title-correo">Avisos y baja de correo</h3></div>
+                <a class="rec-image" href="images/projects/vigilancia/correo.webp" data-vigilancia-lightbox="vigilancia.title-correo" aria-label="Avisos y baja de correo">
+                  <img src="images/projects/vigilancia/correo.webp" width="1672" height="941" alt="" loading="lazy" decoding="async">
+                  <span data-i18n="vigilancia.expand">Ampliar lámina</span>
+                </a>
+                <p data-i18n="vigilancia.desc-correo">Si el correo está habilitado, se avisa tras guardar la visita a los destinatarios que cumplen las preferencias de envío.</p>
+                <details>
+                  <summary data-i18n="vigilancia.showDiagram">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/vigilancia/correo.svg" target="_blank" rel="noopener">
+                    <img src="images/projects/vigilancia/correo.svg" alt="Avisos y baja de correo" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/vigilancia/correo.mmd" download data-i18n="vigilancia.downloadDiagram">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+              <article class="rec-card" id="lamina-sincronizacion">
+                <div class="rec-card-heading"><span class="rec-number" aria-hidden="true">08</span><h3 data-i18n="vigilancia.title-sincronizacion">Actualización en tiempo real</h3></div>
+                <a class="rec-image" href="images/projects/vigilancia/sincronizacion.webp" data-vigilancia-lightbox="vigilancia.title-sincronizacion" aria-label="Actualización en tiempo real">
+                  <img src="images/projects/vigilancia/sincronizacion.webp" width="1672" height="941" alt="" loading="lazy" decoding="async">
+                  <span data-i18n="vigilancia.expand">Ampliar lámina</span>
+                </a>
+                <p data-i18n="vigilancia.desc-sincronizacion">WebSocket comunica cambios a las sesiones autorizadas. La reconexión y el refresco periódico recuperan la vista.</p>
+                <details>
+                  <summary data-i18n="vigilancia.showDiagram">Ver diagrama de flujo</summary>
+                  <a class="rec-diagram" href="images/projects/vigilancia/sincronizacion.svg" target="_blank" rel="noopener">
+                    <img src="images/projects/vigilancia/sincronizacion.svg" alt="Actualización en tiempo real" loading="lazy" decoding="async">
+                  </a>
+                  <a href="images/projects/vigilancia/sincronizacion.mmd" download data-i18n="vigilancia.downloadDiagram">Descargar diagrama editable (Mermaid)</a>
+                </details>
+              </article>
+            </div>
+            <p class="rec-source" data-i18n="vigilancia.source">Documentación elaborada a partir del código de Vigilancia Java (JAR 0.5.2). Los diagramas muestran conexiones lógicas y flujos funcionales.</p>
+          </section>
+
+          <div class="project-kpis">
+            <div class="kpi-box"><span class="kpi-num">7</span><span class="kpi-lbl" data-i18n="vigilancia.screens">Módulos de la aplicación</span></div>
+            <div class="kpi-box"><span class="kpi-num">2</span><span class="kpi-lbl" data-i18n="vigilancia.identities">Formas de iniciar sesión</span></div>
+            <div class="kpi-box"><span class="kpi-num" data-i18n="vigilancia.days">90 días</span><span class="kpi-lbl" data-i18n="vigilancia.notice">Vigencia del enlace de baja</span></div>
+          </div>
+
+          <section class="project-tech-specs" aria-labelledby="vigilancia-doc-title">
+            <h2 id="vigilancia-doc-title" data-i18n="vigilancia.docTitle">Documentación técnica</h2>
+            <p class="doc-hero-quote" data-i18n="vigilancia.overview">Vigilancia reúne las tareas del puesto en una aplicación local. La interfaz, las reglas de negocio y la persistencia se ejecutan desde el mismo JAR. Las integraciones completan la consulta de tarjetas, la autenticación y las comunicaciones.</p>
+            <section class="doc-section-card">
+              <div class="doc-section-header">
+                <div class="doc-section-title-wrap"><span aria-hidden="true">🏛️</span><h3 class="doc-section-title" data-i18n="vigilancia.topology">Topología de infraestructura y conexiones</h3></div>
+                <span class="doc-section-tag" data-i18n="projects.docSec2TagRec">Topología de red</span>
+              </div>
+              <div class="doc-server-grid">
+                <div class="doc-server-card">
+                  <div class="doc-server-name" data-i18n="vigilancia.infraName0">Puesto Windows</div>
+                  <div class="doc-server-role">Java 21 · Maven · PowerShell</div>
+                  <p class="doc-server-desc" data-i18n="vigilancia.infraDesc0">La aplicación se empaqueta como JAR y se ejecuta en el equipo del puesto. El navegador abre la interfaz mediante loopback.</p>
+                </div>
+                <div class="doc-server-card">
+                  <div class="doc-server-name" data-i18n="vigilancia.infraName1">Aplicación y persistencia</div>
+                  <div class="doc-server-role">Spring Boot 4 · Spring Security · H2</div>
+                  <p class="doc-server-desc" data-i18n="vigilancia.infraDesc1">Spring sirve los módulos JavaScript, aplica los permisos y conserva las operaciones en un fichero H2 mediante JDBC.</p>
+                </div>
+                <div class="doc-server-card">
+                  <div class="doc-server-name" data-i18n="vigilancia.infraName2">Lecturas de tarjetas</div>
+                  <div class="doc-server-role">DIGITEK · SQL Server · JDBC</div>
+                  <p class="doc-server-desc" data-i18n="vigilancia.infraDesc2">Una JVM independiente realiza las consultas al SQL Server heredado. Spring llama al conector por HTTPS local y sirve las fotos con una imagen de reserva.</p>
+                </div>
+                <div class="doc-server-card">
+                  <div class="doc-server-name" data-i18n="vigilancia.infraName3">Identidad y comunicaciones</div>
+                  <div class="doc-server-role">Windows SSO · WebSocket · SMTP</div>
+                  <p class="doc-server-desc" data-i18n="vigilancia.infraDesc3">Windows valida la identidad integrada. WebSocket actualiza sesiones habilitadas y SMTP entrega avisos cuando está configurado.</p>
+                </div>
+              </div>
+            </section>
+            <section class="doc-section-card">
+              <div class="doc-section-header">
+                <div class="doc-section-title-wrap"><span aria-hidden="true">📦</span><h3 class="doc-section-title" data-i18n="vigilancia.modules">Catálogo de módulos funcionales</h3></div>
+                <span class="doc-section-tag" data-i18n="projects.docSec3TagRec">Arquitectura de software</span>
+              </div>
+              <div class="doc-modules-grid">
+                <div class="doc-module-card">
+                  <div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">1</span><code class="doc-module-file">VisitasService.java</code></div>
+                  <h4 class="doc-module-name" data-i18n="vigilancia.moduleName0">Visitas</h4>
+                  <p class="doc-module-desc" data-i18n="vigilancia.moduleDesc0">Registra llegada, entrada y salida. Permite buscar visitas, consultar quién sigue dentro y detectar coincidencias antes del alta.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">2</span><code class="doc-module-file">TaxiService.java</code></div>
+                  <h4 class="doc-module-name" data-i18n="vigilancia.moduleName1">Taxis</h4>
+                  <p class="doc-module-desc" data-i18n="vigilancia.moduleDesc1">Gestiona el registro y la consulta de servicios de taxi.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">3</span><code class="doc-module-file">LlamadasController.java</code></div>
+                  <h4 class="doc-module-name" data-i18n="vigilancia.moduleName2">Llamadas</h4>
+                  <p class="doc-module-desc" data-i18n="vigilancia.moduleDesc2">Gestiona la anotación y la consulta de llamadas del puesto.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">4</span><code class="doc-module-file">TarjetasController.java</code></div>
+                  <h4 class="doc-module-name" data-i18n="vigilancia.moduleName3">Tarjetas</h4>
+                  <p class="doc-module-desc" data-i18n="vigilancia.moduleDesc3">Consulta las lecturas de DIGITEK y gestiona el registro y las fotos de tarjetas.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">5</span><code class="doc-module-file">UsuarioController.java</code></div>
+                  <h4 class="doc-module-name" data-i18n="vigilancia.moduleName4">Usuarios</h4>
+                  <p class="doc-module-desc" data-i18n="vigilancia.moduleDesc4">Mantiene cuentas, perfiles, asignaciones y preferencias de contacto.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">6</span><code class="doc-module-file">DestinosController.java</code></div>
+                  <h4 class="doc-module-name" data-i18n="vigilancia.moduleName5">Destinos</h4>
+                  <p class="doc-module-desc" data-i18n="vigilancia.moduleDesc5">Mantiene los destinos seleccionables al registrar una visita.</p>
+                </div>
+                <div class="doc-module-card">
+                  <div class="doc-module-top"><span class="doc-module-num" aria-hidden="true">7</span><code class="doc-module-file">AutorizadosController.java</code></div>
+                  <h4 class="doc-module-name" data-i18n="vigilancia.moduleName6">Autorizados</h4>
+                  <p class="doc-module-desc" data-i18n="vigilancia.moduleDesc6">Mantiene el catálogo de autorizantes y su disponibilidad por turnos y ausencias.</p>
+                </div>
+              </div>
+            </section>
+            <section class="doc-section-card">
+              <div class="doc-section-header">
+                <div class="doc-section-title-wrap"><span aria-hidden="true">⚡</span><h3 class="doc-section-title" data-i18n="vigilancia.pipeline">Flujo operativo de una visita</h3></div>
+                <span class="doc-section-tag" data-i18n="projects.docSec4TagRec">Secuencia y ciclo de vida</span>
+              </div>
+              <div class="pipeline-track">
+                <div class="pipeline-step">
+                  <span class="pipeline-step-badge" aria-hidden="true">1</span>
+                  <span class="pipeline-step-title" data-i18n="vigilancia.stepName0">Identificar</span>
+                  <span class="pipeline-step-desc" data-i18n="vigilancia.stepDesc0">Abrir sesión con Windows o con una cuenta local.</span>
+                </div>
+                <div class="pipeline-step">
+                  <span class="pipeline-step-badge" aria-hidden="true">2</span>
+                  <span class="pipeline-step-title" data-i18n="vigilancia.stepName1">Registrar llegada</span>
+                  <span class="pipeline-step-desc" data-i18n="vigilancia.stepDesc1">Indicar empresa, nombre, autorizante y destino.</span>
+                </div>
+                <div class="pipeline-step">
+                  <span class="pipeline-step-badge" aria-hidden="true">3</span>
+                  <span class="pipeline-step-title" data-i18n="vigilancia.stepName2">Validar</span>
+                  <span class="pipeline-step-desc" data-i18n="vigilancia.stepDesc2">Comprobar la disponibilidad y revisar coincidencias con visitas abiertas.</span>
+                </div>
+                <div class="pipeline-step">
+                  <span class="pipeline-step-badge" aria-hidden="true">4</span>
+                  <span class="pipeline-step-title" data-i18n="vigilancia.stepName3">Registrar entrada</span>
+                  <span class="pipeline-step-desc" data-i18n="vigilancia.stepDesc3">Marcar el acceso y actualizar la vista de visitas.</span>
+                </div>
+                <div class="pipeline-step">
+                  <span class="pipeline-step-badge" aria-hidden="true">5</span>
+                  <span class="pipeline-step-title" data-i18n="vigilancia.stepName4">Registrar salida</span>
+                  <span class="pipeline-step-desc" data-i18n="vigilancia.stepDesc4">Cerrar el paso y conservar las marcas para su consulta.</span>
+                </div>
+              </div>
+              <h4 class="doc-section-title" data-i18n="vigilancia.flowTitle">Diagrama general de flujo</h4>
+              <p data-i18n="vigilancia.flowDesc">Desde la identificación del operador hasta la entrada y salida de la visita, con las integraciones que acompañan al registro.</p>
+              <a class="rec-image vigilancia-flow" href="images/projects/vigilancia/flujo-general.svg" data-vigilancia-lightbox="vigilancia.flowTitle">
+                <img src="images/projects/vigilancia/flujo-general.svg" alt="" loading="lazy" decoding="async">
+                <span data-i18n="vigilancia.showDiagram">Ver diagrama de flujo</span>
+              </a>
+              <a href="images/projects/vigilancia/flujo-general.mmd" download data-i18n="vigilancia.downloadDiagram">Descargar diagrama editable (Mermaid)</a>
+            </section>
+            <section class="doc-section-card">
+              <div class="doc-section-header">
+                <div class="doc-section-title-wrap"><span aria-hidden="true">🔐</span><h3 class="doc-section-title" data-i18n="vigilancia.rules">Reglas de negocio y autorización</h3></div>
+                <span class="doc-section-tag" data-i18n="vigilancia.ruleTag">Validación y trazabilidad</span>
+              </div>
+              <div class="doc-rules-grid">
+                <div class="doc-rule-card rule-soap">
+                  <h4 class="doc-rule-header" data-i18n="vigilancia.rulesName0">Duplicados y autorizantes</h4>
+                  <p class="doc-rule-desc" data-i18n="vigilancia.rulesDesc0">Una visita abierta con el mismo DNI o matrícula requiere confirmación explícita. Si el autorizante está de baja, el registro se bloquea y se indica el alternativo cuando existe.</p>
+                </div>
+                <div class="doc-rule-card rule-mssql">
+                  <h4 class="doc-rule-header" data-i18n="vigilancia.rulesName1">Permisos por perfil</h4>
+                  <p class="doc-rule-desc" data-i18n="vigilancia.rulesDesc1">Administración, vigilancia y consulta tienen permisos distintos. El perfil de autorización solo ve las visitas asociadas a sus asignaciones. Las identidades Windows nuevas comienzan como invitadas.</p>
+                </div>
+                <div class="doc-rule-card rule-backoff">
+                  <h4 class="doc-rule-header" data-i18n="vigilancia.rulesName2">Eventos tras guardar</h4>
+                  <p class="doc-rule-desc" data-i18n="vigilancia.rulesDesc2">La aplicación persiste el cambio antes de difundirlo. La entrega de avisos depende de la configuración SMTP y de las preferencias del destinatario.</p>
+                </div>
+              </div>
+            </section>
+            <section class="doc-section-card">
+              <div class="doc-section-header">
+                <div class="doc-section-title-wrap"><span aria-hidden="true">⚙️</span><h3 class="doc-section-title" data-i18n="vigilancia.operation">Despliegue, histórico y verificación</h3></div>
+                <span class="doc-section-tag" data-i18n="vigilancia.operationTag">Operación local</span>
+              </div>
+              <div class="doc-rules-grid">
+                <div class="doc-rule-card rule-soap">
+                  <h4 class="doc-rule-header" data-i18n="vigilancia.operationName0">Arranque local</h4>
+                  <p class="doc-rule-desc" data-i18n="vigilancia.operationDesc0">El arranque automatizado en Windows puede iniciar el JAR y el conector DIGITEK. Maven incorpora los recursos web al paquete.</p>
+                </div>
+                <div class="doc-rule-card rule-mssql">
+                  <h4 class="doc-rule-header" data-i18n="vigilancia.operationName1">Histórico de visitas</h4>
+                  <p class="doc-rule-desc" data-i18n="vigilancia.operationDesc1">La migración del histórico se ejecuta como proceso independiente. El registro operativo actual se guarda en H2.</p>
+                </div>
+                <div class="doc-rule-card rule-backoff">
+                  <h4 class="doc-rule-header" data-i18n="vigilancia.operationName2">Verificación de integraciones</h4>
+                  <p class="doc-rule-desc" data-i18n="vigilancia.operationDesc2">El proyecto incluye pruebas con H2 temporal, tablas de DIGITEK sintéticas, buzón SMTP local y sesiones WebSocket de distintos perfiles.</p>
+                </div>
+              </div>
+            </section>
+            <a class="btn btn-secondary btn-sm" href="images/projects/vigilancia/documentacion-es.md" data-vigilancia-doc download data-i18n="vigilancia.docDownload">Descargar documentación técnica (Markdown)</a>
+          </section>
+
+          <div class="tech-tags" aria-label="Tecnologías utilizadas" data-i18n-aria="vigilancia.stack">
+            <span class="tech-badge" title="Java 21"><img src="images/logos/java-carousel.png" alt="" class="tech-icon" width="18" height="18" loading="lazy"><span>Java 21</span></span>
+              <span class="tech-badge" title="Spring Boot"><img src="images/logos/spring-boot-carousel.png" alt="" class="tech-icon" width="18" height="18" loading="lazy"><span>Spring Boot</span></span>
+              <span class="tech-badge" title="JavaScript"><img src="images/logos/javascript.svg" alt="" class="tech-icon" width="18" height="18" loading="lazy"><span>JavaScript</span></span>
+              <span class="tech-badge" title="H2"><span>H2</span></span>
+              <span class="tech-badge" title="SQL Server · DIGITEK"><img src="images/logos/sqlserver.svg" alt="" class="tech-icon" width="18" height="18" loading="lazy"><span>SQL Server · DIGITEK</span></span>
+              <span class="tech-badge" title="Windows SSO"><img src="images/logos/microsoft.svg" alt="" class="tech-icon" width="18" height="18" loading="lazy"><span>Windows SSO</span></span>
+              <span class="tech-badge" title="WebSocket"><img src="images/logos/websocket.svg" alt="" class="tech-icon" width="18" height="18" loading="lazy"><span>WebSocket</span></span>
+              <span class="tech-badge" title="Maven"><span>Maven</span></span>
+              <span class="tech-badge" title="SMTP"><span>SMTP</span></span>
+          </div>
+          <div class="project-drawer-action">
+            <button type="button" class="btn-drawer-toggle" onclick="toggleTechDrawer('drawer-vigilancia', this)" aria-expanded="false" aria-controls="drawer-vigilancia">
+              <span class="btn-drawer-left"><span class="btn-drawer-text" data-i18n="projects.drawerExpand">Desplegar Aspectos Técnicos Clave</span></span>
+              <svg class="btn-drawer-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="project-tech-drawer" id="drawer-vigilancia">
+          <div class="drawer-inner"><div class="project-bullets">
+            <h3 data-i18n="projects.techAspects">Aspectos Técnicos Clave</h3>
+            <ul>
+              <li data-i18n="vigilancia.desc-arquitectura">El JAR reúne la interfaz JavaScript, la API REST y WebSocket. H2 conserva los datos operativos del puesto.</li>
+              <li data-i18n="vigilancia.desc-digitek">El conector Java aísla la consulta a SQL Server de DIGITEK. Las fotos tienen una imagen de reserva.</li>
+              <li data-i18n="vigilancia.desc-sincronizacion">WebSocket comunica cambios a las sesiones autorizadas. La reconexión y el refresco periódico recuperan la vista.</li>
+            </ul>
+          </div></div>
+        </div>
+      </article>
+
       <nav class="project-page-nav" aria-label="Navegación entre proyectos">
-        <a href="proyecto-rpa-ots.html" class="project-nav-link" title="Ir a Agente Borrar OTs · RPA Desatendido AS/400">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-          <span><strong>Anterior:</strong> Agente Borrar OTs · RPA Desatendido AS/400</span>
+        <a href="proyecto-reclamaciones.html" class="project-nav-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+          <span><strong data-i18n="vigilancia.previous">Anterior</strong> · <span data-i18n="projects.p1Name">Reclamaciones · Bobinas de Papel</span></span>
         </a>
-        <a href="proyectos.html" class="project-nav-link" title="Volver al índice de proyectos">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-          <span>Todos los Proyectos</span>
-        </a>
-        <a href="proyecto-reclamaciones.html" class="project-nav-link" title="Ir a Reclamaciones · Bobinas de Papel">
-          <span><strong>Siguiente:</strong> Reclamaciones · Bobinas de Papel</span>
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        <a href="proyectos.html" class="project-nav-link" data-i18n="projects.filterAll">Todos los proyectos</a>
+        <a href="proyecto-monitor.html" class="project-nav-link">
+          <span><strong data-i18n="vigilancia.next">Siguiente</strong> · Monitor</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
         </a>
       </nav>
 
@@ -374,7 +547,8 @@
     </div>
   </div>
 
-  <script src="translations.js?v=6"></script>
+  <script src="translations.js?v=20"></script>
+  <script src="vigilancia.js?v=1"></script>
   <script src="script.js?v=6"></script>
 </body>
 </html>

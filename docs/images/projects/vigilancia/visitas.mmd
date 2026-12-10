@@ -1,0 +1,9 @@
+flowchart TD
+ A[Registrar llegada] --> B{Datos válidos y autorizante disponible}
+ B -->|No| C[Corregir el formulario]
+ B -->|Sí| D{DNI o matrícula con visita abierta}
+ D -->|Sí| E[Pedir confirmación]
+ E -->|Confirmar| F[(Guardar visita)]
+ E -->|Cancelar| C
+ D -->|No| F
+ F --> G[Marcar entrada] --> H[Marcar salida] --> I[Consultar histórico]

@@ -1,0 +1,7 @@
+flowchart LR
+ A[Pantalla de tarjetas] --> B[Spring Boot]
+ B -->|HTTPS local| C[Conector Java]
+ C -->|JDBC| D[(SQL Server DIGITEK)]
+ B --> E{Foto disponible}
+ E -->|Sí| F[Foto de tarjeta]
+ E -->|No| G[Imagen de reserva]

@@ -1,0 +1,7 @@
+flowchart TD
+ A[Visita guardada] --> B{Correo habilitado}
+ B -->|Sí| C[Seleccionar destinatarios activos]
+ B -->|No| D[Registro disponible]
+ C --> E[Enviar aviso vía SMTP]
+ E --> F[Enlace de baja de 90 días]
+ F --> G[Actualizar preferencia de correo]

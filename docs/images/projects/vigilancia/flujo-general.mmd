@@ -1,0 +1,21 @@
+flowchart TD
+ A[Puesto de control · Navegador] --> B{Iniciar sesión}
+ B -->|Windows| C[Identidad integrada]
+ B -->|Cuenta local| D[Credenciales locales]
+ C --> E[Spring Boot · Resolver perfil]
+ D --> E
+ E <-->|Permisos y asignaciones| F[(H2)]
+ E --> G{Módulo}
+ G -->|Visitas| H[Registrar llegada y validar]
+ H --> I{Visita abierta con mismo identificador}
+ I -->|Sí| J[Solicitar confirmación]
+ I -->|No| K[Guardar visita]
+ J -->|Confirmar| K
+ J -->|Cancelar| H
+ K --> L[Marcar entrada] --> M[Marcar salida]
+ K -->|Si está habilitado| N[Aviso SMTP]
+ K --> O[WebSocket según permisos]
+ K --> F
+ M --> F
+ G -->|Tarjetas| P[Conector DIGITEK] --> Q[(SQL Server)]
+ G -->|Taxis, llamadas y catálogos| F
