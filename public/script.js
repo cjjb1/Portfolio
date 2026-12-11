@@ -235,27 +235,63 @@ if (navToggle && navLinks) {
 // ==========================================
 // 4. Filtro de proyectos
 // ==========================================
-const filterBtns = document.querySelectorAll('.filter-btn');
+const filterBtns = document.querySelectorAll('.filter-btn[data-filter]');
 const projectItems = document.querySelectorAll('.project-item');
+const technologyFilter = document.getElementById('technology-filter');
+const projectsEmpty = document.getElementById('projects-empty');
+const projectLanguages = new Map([
+  ['nodejs', 'Node.js'], ['java', 'Java'], ['python', 'Python'],
+  ['typescript', 'TypeScript'], ['rust', 'Rust'], ['javascript', 'JS'], ['php', 'PHP'],
+]);
+const requestedTechnology = new URLSearchParams(window.location.search).get('tech');
+let selectedTechnology = projectLanguages.has(requestedTechnology) ? requestedTechnology : null;
+let selectedCategory = 'all';
+
+function applyProjectFilters() {
+  let visibleCount = 0;
+  projectItems.forEach(item => {
+    const categories = (item.getAttribute('data-category') || '').split(/\s+/);
+    const technologies = (item.getAttribute('data-technologies') || '').split(/\s+/);
+    const matchesCategory = selectedCategory === 'all' || categories.includes(selectedCategory);
+    const matchesTechnology = !selectedTechnology || technologies.includes(selectedTechnology);
+    const visible = matchesCategory && matchesTechnology;
+    item.style.display = visible ? (item.classList.contains('project-card') ? 'flex' : 'grid') : 'none';
+    if (visible) visibleCount++;
+  });
+  filterBtns.forEach(btn => {
+    const active = btn.getAttribute('data-filter') === selectedCategory;
+    btn.classList.toggle('active', active);
+    btn.setAttribute('aria-pressed', String(active));
+  });
+  if (technologyFilter) {
+    technologyFilter.hidden = !selectedTechnology;
+    technologyFilter.textContent = selectedTechnology ? projectLanguages.get(selectedTechnology) + ' ×' : '';
+  }
+  if (projectsEmpty) projectsEmpty.hidden = visibleCount > 0;
+}
+
+function clearProjectTechnology() {
+  selectedTechnology = null;
+  const url = new URL(window.location.href);
+  url.searchParams.delete('tech');
+  window.history.replaceState(null, '', url.pathname + url.search + url.hash);
+}
 
 filterBtns.forEach(btn => {
   btn.addEventListener('click', () => {
-    filterBtns.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-
-    const filter = btn.getAttribute('data-filter');
-
-    projectItems.forEach(item => {
-      const categories = item.getAttribute('data-category') || '';
-      const isCard = item.classList.contains('project-card');
-      if (filter === 'all' || categories.includes(filter)) {
-        item.style.display = isCard ? 'flex' : 'grid';
-      } else {
-        item.style.display = 'none';
-      }
-    });
+    selectedCategory = btn.getAttribute('data-filter');
+    if (selectedCategory === 'all') clearProjectTechnology();
+    applyProjectFilters();
   });
 });
+
+if (technologyFilter) {
+  technologyFilter.addEventListener('click', () => {
+    clearProjectTechnology();
+    applyProjectFilters();
+  });
+}
+if (filterBtns.length) applyProjectFilters();
 
 // ==========================================
 // 5. Modal Lightbox para infografías y CV
