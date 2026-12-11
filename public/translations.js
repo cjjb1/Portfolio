@@ -651,6 +651,9 @@ window.I18N = {
       c1Item2: "<strong>Go (Golang):</strong> Clientes nativos multiplataforma y binarios de alto rendimiento.",
       c1Item3: "<strong>PowerShell 5.1 / 7:</strong> Automatización de sistemas, scripting avanzado y RPA.",
       c1Item4: "<strong>Servicios Windows & Daemons:</strong> Despliegues desatendidos con NSSM, forever y scripts init.d.",
+      c1Item5: "<strong>Java + Spring Boot:</strong> Aplicaciones corporativas, APIs REST y servicios backend seguros.",
+      c1Item6: "<strong>Python:</strong> Automatización, procesamiento de datos e integración de sistemas.",
+      c1Item7: "<strong>Rust:</strong> Servicios nativos de alto rendimiento, telemetría e integración con hardware.",
 
       c2Title: "Mainframe & Sistemas Críticos",
       c2Item1: "<strong>IBM i / AS400:</strong> Consultas ODBC directas sobre esquemas de producción DB2.",
@@ -1342,6 +1345,9 @@ window.I18N = {
       c1Item2: "<strong>Go (Golang):</strong> Cross-platform native clients and high-throughput, low-latency binaries.",
       c1Item3: "<strong>PowerShell 5.1 / 7:</strong> Systems automation, advanced administrative scripting, and RPA.",
       c1Item4: "<strong>Windows Services & Daemons:</strong> Headless enterprise deployments with NSSM, forever, and init.d scripts.",
+      c1Item5: "<strong>Java + Spring Boot:</strong> Enterprise applications, REST APIs and secure backend services.",
+      c1Item6: "<strong>Python:</strong> Automation, data processing and systems integration.",
+      c1Item7: "<strong>Rust:</strong> High-performance native services, telemetry and hardware integration.",
 
       c2Title: "Mainframe & Mission-Critical Systems",
       c2Item1: "<strong>IBM i / AS400:</strong> Direct ODBC queries and stored procedures across DB2 production schemas.",
