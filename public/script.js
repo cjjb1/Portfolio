@@ -241,7 +241,7 @@ const technologyFilter = document.getElementById('technology-filter');
 const projectsEmpty = document.getElementById('projects-empty');
 const projectLanguages = new Map([
   ['nodejs', 'Node.js'], ['java', 'Java'], ['python', 'Python'],
-  ['typescript', 'TypeScript'], ['rust', 'Rust'], ['javascript', 'JS'], ['php', 'PHP'],
+  ['typescript', 'TypeScript'], ['rust', 'Rust'], ['javascript', 'JS'], ['php', 'PHP'], ['go', 'Go'],
 ]);
 const requestedTechnology = new URLSearchParams(window.location.search).get('tech');
 let selectedTechnology = projectLanguages.has(requestedTechnology) ? requestedTechnology : null;
