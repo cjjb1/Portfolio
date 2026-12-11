@@ -22,7 +22,7 @@ window.I18N = {
       langTitle: "Alternar idioma (ES / EN)"
     },
     hero: {
-      badge: "Node.js · TypeScript · Go · Python · GenAI & MCP",
+      badge: "Node.js · Java · TypeScript · Go · Python · GenAI & MCP",
       titleLine1: "Senior Full Stack &",
       titleLine2: "Agentic AI Engineer",
       subtitle: "especializado en el diseño, desarrollo y puesta en producción de aplicaciones corporativas <strong>end-to-end</strong> y <strong>agentes de IA</strong> para automatizar procesos empresariales. Experiencia en <strong>arquitectura de software</strong>, APIs e integración de sistemas, desde el análisis de necesidades hasta su implementación en producción.",
@@ -716,7 +716,7 @@ window.I18N = {
       langTitle: "Switch language (ES / EN)"
     },
     hero: {
-      badge: "Node.js · TypeScript · Go · Python · GenAI & MCP",
+      badge: "Node.js · Java · TypeScript · Go · Python · GenAI & MCP",
       titleLine1: "Senior Full Stack &",
       titleLine2: "Agentic AI Engineer",
       subtitle: "Specialized in the design, development and production deployment of <strong>end-to-end</strong> enterprise applications and <strong>AI agents</strong> to automate business processes. Experience in <strong>software architecture</strong>, APIs and systems integration, from requirements analysis through production implementation.",
