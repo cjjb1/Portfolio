@@ -239,12 +239,47 @@ const filterBtns = document.querySelectorAll('.filter-btn[data-filter]');
 const projectItems = document.querySelectorAll('.project-item');
 const technologyFilter = document.getElementById('technology-filter');
 const projectsEmpty = document.getElementById('projects-empty');
-const projectLanguages = new Map([
+const projectTechnologies = new Map([
   ['nodejs', 'Node.js'], ['java', 'Java'], ['python', 'Python'],
   ['typescript', 'TypeScript'], ['rust', 'Rust'], ['javascript', 'JS'], ['php', 'PHP'], ['go', 'Go'],
+  ["claude", "Claude"],
+  ["codex", "Codex"],
+  ["antigravity", "Antigravity"],
+  ["n8n", "n8n"],
+  ["zapier", "Zapier"],
+  ["make", "Make"],
+  ["mcp", "MCP"],
+  ["spec-driven", "Spec-Driven Dev"],
+  ["powershell", "PowerShell 7"],
+  ["express", "Express.js"],
+  ["spring-boot", "Spring Boot"],
+  ["react", "React"],
+  ["nextjs", "Next.js"],
+  ["vue", "Vue.js"],
+  ["angular", "Angular"],
+  ["django", "Django"],
+  ["laravel", "Laravel"],
+  ["wails", "Wails (Go + Web)"],
+  ["postgresql", "PostgreSQL"],
+  ["mysql", "MySQL"],
+  ["mariadb", "MariaDB"],
+  ["sqlserver", "SQL Server"],
+  ["mongodb", "MongoDB"],
+  ["odbc", "ODBC DB2"],
+  ["render", "Render Cloud"],
+  ["azure", "Azure"],
+  ["docker", "Docker"],
+  ["synology", "Synology NAS"],
+  ["git", "Git"],
+  ["github", "GitHub"],
+  ["ibm-i", "IBM i (AS/400)"],
+  ["hllapi", "IBM HLLAPI"],
+  ["rest-api", "APIs REST"],
+  ["outlook-mapi", "Outlook MAPI"],
+  ["ni-daqmx", "NI-DAQmx"],
 ]);
 const requestedTechnology = new URLSearchParams(window.location.search).get('tech');
-let selectedTechnology = projectLanguages.has(requestedTechnology) ? requestedTechnology : null;
+let selectedTechnology = projectTechnologies.has(requestedTechnology) ? requestedTechnology : null;
 let selectedCategory = 'all';
 
 function applyProjectFilters() {
@@ -265,7 +300,7 @@ function applyProjectFilters() {
   });
   if (technologyFilter) {
     technologyFilter.hidden = !selectedTechnology;
-    technologyFilter.textContent = selectedTechnology ? projectLanguages.get(selectedTechnology) + ' ×' : '';
+    technologyFilter.textContent = selectedTechnology ? projectTechnologies.get(selectedTechnology) + ' ×' : '';
   }
   if (projectsEmpty) projectsEmpty.hidden = visibleCount > 0;
 }
