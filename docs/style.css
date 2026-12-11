@@ -4905,3 +4905,22 @@ a.tech-carousel-item:focus-visible {
   }
 }
 
+
+/* Technology stack: category headings and individual technology cards. */
+#skills .skill-category { display: block; padding: 28px; }
+#skills .skill-heading { display: flex; align-items: center; gap: 12px; padding-bottom: 20px; margin-bottom: 22px; border-bottom: 1px solid var(--border-subtle); }
+#skills .skill-heading .cat-icon { font-size: 1.5rem; margin: 0; }
+#skills .skill-heading h3 { margin: 0; font-size: 1.3rem; }
+#skills .skill-category ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+#skills .stack-technology { display: flex; align-items: flex-start; gap: 16px; padding: 18px; border: 1px solid var(--border-subtle); border-radius: 12px; min-width: 0; }
+#skills .stack-logos { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px; flex: 0 0 64px; padding-top: 2px; }
+#skills .stack-logos img { width: 28px; height: 28px; object-fit: contain; }
+#skills .stack-logos img[src*="render-wordmark"] { width: 60px; }
+#skills .stack-copy { min-width: 0; font-size: .88rem; line-height: 1.6; }
+#skills .stack-copy strong { font-size: .95rem; margin-bottom: 6px; }
+@media (max-width: 768px) {
+ #skills .skill-category { padding: 20px 16px; }
+ #skills .skill-category ul { grid-template-columns: minmax(0, 1fr); }
+ #skills .stack-technology { padding: 14px; gap: 12px; }
+ #skills .stack-logos { flex-basis: 60px; }
+}
