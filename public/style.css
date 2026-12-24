@@ -305,7 +305,7 @@ code {
 
 /* Hero Section (GoHighLevel Split Layout con Degradado Negro a Azul) */
 .hero-section {
-  padding: 110px 24px 85px;
+  padding: 110px 24px 40px;
   position: relative;
   overflow: hidden;
   background: linear-gradient(180deg, 
@@ -663,7 +663,7 @@ code {
 
 /* Banner de Métricas */
 .metrics-banner {
-  padding: 34px 0;
+  padding: 22px 0;
   background: #07223d;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -2592,7 +2592,7 @@ img.render-symbol {
   }
 
   .hero-section {
-    padding: 70px 16px 32px;
+    padding: 70px 16px 22px;
   }
   .hero-badge {
     font-size: 0.78rem;
@@ -3587,7 +3587,7 @@ img.render-symbol {
 }
 
 .tech-carousel-section {
-  padding: 3.5rem 0;
+  padding: 1.25rem 0;
   background: rgba(14, 19, 31, 0.7);
   border-top: 1px solid var(--border-subtle);
   border-bottom: 1px solid var(--border-subtle);
@@ -3790,7 +3790,7 @@ a.tech-carousel-item:focus-visible {
     padding-top: 2rem;
   }
   .tech-carousel-section {
-    padding: 2.5rem 0;
+    padding: 0.75rem 0;
   }
   .tech-carousel-header {
     margin-bottom: 1.25rem;
