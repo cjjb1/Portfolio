@@ -73,9 +73,9 @@
   <rect x="284.0849999999999" y="323.55000000000007" width="243.50199999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
   <text x="405.8359999999999" y="342.00000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Hash SHA-256 en ivido.api_claves</text>
 </g>
-<g class="node" data-id="SOAPService" data-label="SOAP MyDoc RCSERVER03" data-shape="rectangle">
+<g class="node" data-id="SOAPService" data-label="SOAP MyDoc Server 03" data-shape="rectangle">
   <rect x="297.2066666666666" y="427.9000000000001" width="210.15699999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="402.28516666666656" y="446.3500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">SOAP MyDoc RCSERVER03</text>
+  <text x="402.28516666666656" y="446.3500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">SOAP MyDoc Server 03</text>
 </g>
 <g class="node" data-id="DiscoCache" data-label="Caché compartida en Disco" data-shape="rectangle">
   <rect x="535.3636666666665" y="427.9000000000001" width="201.265" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
