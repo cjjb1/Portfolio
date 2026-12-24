@@ -3891,39 +3891,7 @@ a.tech-carousel-item:focus-visible {
   filter: drop-shadow(0 2px 5px rgba(0, 0, 0, 0.1));
 }
 
-[data-theme="light"] .carousel-logo.llm-carousel-logo {
-  width: 64px;
-  height: 64px;
-}
-
-.carousel-logo.rag-carousel-logo {
-  width: 76px;
-  height: 76px;
-}
-
-.carousel-logo.langchain-carousel-logo {
-  width: 100px;
-  height: 64px;
-}
-
-@media (max-width: 768px) {
-  .carousel-logo.llm-carousel-logo {
-    width: 54px;
-    height: 54px;
-  }
-
-  .carousel-logo.rag-carousel-logo {
-    width: 64px;
-    height: 64px;
-  }
-
-  .carousel-logo.langchain-carousel-logo {
-    width: 84px;
-    height: 54px;
-  }
-}
-
-.carousel-logo.rust-carousel-logo {
+[data-theme="light"] .carousel-logo.rust-carousel-logo {
   filter: none;
 }
 
